@@ -1,0 +1,6 @@
+scenario,spearman_vs_base,top5_overlap_with_base,top5_districts
+base (55/20/25),1.0,5,Chennai; Gautam Buddha Nagar; Jaipur; Gurugram; New Delhi
+equal (33/33/33),0.917,4,Chennai; Gautam Buddha Nagar; Ranga Reddy; New Delhi; Jaipur
+groundwater only,0.77,3,Bengaluru Urban; Gurugram; Jaipur; Bengaluru Rural; New Delhi
+groundwater + cluster (70/0/30),0.98,3,Chennai; Bengaluru Urban; Bengaluru Rural; Gurugram; Gautam Buddha Nagar
+climate-heavy (40/40/20),0.985,5,Chennai; Jaipur; Gautam Buddha Nagar; Gurugram; New Delhi
