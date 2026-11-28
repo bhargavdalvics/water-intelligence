@@ -1,0 +1,716 @@
+state,assessment_year,district,annual_recharge_ham,extractable_resource_ham,extraction_irrigation_ham,extraction_industrial_ham,extraction_domestic_ham,total_extraction_ham,future_availability_ham,stage_of_extraction_pct,category,source_file,source_sheet
+Andhra Pradesh,2024,Alluri Sitharama Raju,158224.23,150312.39,577.32,0.0,1661.26,2239.02,148119.42,1.49,Safe,compilation_2024_district.csv,csv
+Andhra Pradesh,2024,Anakapalli,81952.63,77854.81,15719.33,478.55,4769.1,20967.06,56646.98,26.93,Safe,compilation_2024_district.csv,csv
+Andhra Pradesh,2024,Ananthapuramu,121973.06,115874.29,36312.74,727.29,3886.21,40926.43,74925.11,35.32,Safe,compilation_2024_district.csv,csv
+Andhra Pradesh,2024,Annamayya,86570.31,82241.76,31820.22,137.75,3505.52,35463.41,45491.54,43.12,Safe,compilation_2024_district.csv,csv
+Andhra Pradesh,2024,Bapatla,70278.62,66764.66,15491.49,55.24,2709.38,18256.09,48843.3,27.34,Safe,compilation_2024_district.csv,csv
+Andhra Pradesh,2024,Chittoor,90425.47,85903.88,45253.99,1366.52,4283.36,50903.85,34698.53,59.26,Safe,compilation_2024_district.csv,csv
+Andhra Pradesh,2024,East Godavari,107290.0,101925.38,30888.78,1120.8,2157.51,34167.05,68798.43,33.52,Safe,compilation_2024_district.csv,csv
+Andhra Pradesh,2024,Eluru,182812.6,173671.73,37003.69,501.84,10198.63,47703.69,126197.81,27.47,Safe,compilation_2024_district.csv,csv
+Andhra Pradesh,2024,Guntur,54501.68,51776.57,7827.2,218.34,2561.57,10607.13,40942.74,20.49,Safe,compilation_2024_district.csv,csv
+Andhra Pradesh,2024,Kakinada,112593.74,107164.96,13340.42,1878.77,1876.95,17096.02,90026.1,15.95,Safe,compilation_2024_district.csv,csv
+Andhra Pradesh,2024,Konaseema,112249.52,106636.87,9257.82,36.32,1292.5,10586.63,96004.32,9.93,Safe,compilation_2024_district.csv,csv
+Andhra Pradesh,2024,Krishna,166744.55,158407.25,43910.82,1011.94,2037.46,46960.08,110791.85,29.65,Safe,compilation_2024_district.csv,csv
+Andhra Pradesh,2024,Kurnool,67454.88,64082.01,13993.36,71.27,5532.47,19597.28,44662.31,30.58,Safe,compilation_2024_district.csv,csv
+Andhra Pradesh,2024,Ntr,64259.16,61046.13,20329.46,1133.88,2432.47,23895.84,37302.85,39.14,Safe,compilation_2024_district.csv,csv
+Andhra Pradesh,2024,Nandyal,82220.45,78109.31,12220.88,128.4,505.41,12854.15,65255.16,16.46,Safe,compilation_2024_district.csv,csv
+Andhra Pradesh,2024,Palnadu,101476.39,96402.46,24865.33,65.92,4304.85,29236.42,68904.95,30.33,Safe,compilation_2024_district.csv,csv
+Andhra Pradesh,2024,Parvathipuram Manyam,91444.53,86871.96,20015.69,12.96,1766.91,21795.33,66218.62,25.09,Safe,compilation_2024_district.csv,csv
+Andhra Pradesh,2024,Prakasam,98336.18,93419.1,41469.89,509.48,4734.19,46714.02,55899.08,50.0,Safe,compilation_2024_district.csv,csv
+Andhra Pradesh,2024,Sri Potti Sriramulu Nellore,196974.59,187125.49,37110.91,987.25,5790.41,43888.77,144094.45,23.45,Safe,compilation_2024_district.csv,csv
+Andhra Pradesh,2024,Sri Sathya Sai,119894.4,113899.53,60054.71,132.17,8904.83,69091.82,53422.23,60.66,Safe,compilation_2024_district.csv,csv
+Andhra Pradesh,2024,Srikakulam,132192.71,125582.86,36702.64,369.91,7287.27,44359.44,86698.19,35.32,Safe,compilation_2024_district.csv,csv
+Andhra Pradesh,2024,Tirupati,161536.05,153458.94,48299.63,1496.79,3806.18,53602.53,100140.9,34.93,Safe,compilation_2024_district.csv,csv
+Andhra Pradesh,2024,Visakhapatnam,12621.7,11990.61,2880.58,50.57,2451.06,5382.2,6078.37,44.89,Safe,compilation_2024_district.csv,csv
+Andhra Pradesh,2024,Vizianagaram,142743.54,135606.07,33889.28,110.26,1808.8,35808.31,101992.74,26.41,Safe,compilation_2024_district.csv,csv
+Andhra Pradesh,2024,West Godavari,55928.87,53132.45,3861.02,101.52,473.89,4436.22,48039.7,8.35,Safe,compilation_2024_district.csv,csv
+Andhra Pradesh,2024,Y.S.R Kadapa,107245.43,101882.95,31716.54,430.43,9295.14,41442.26,62494.21,40.68,Safe,compilation_2024_district.csv,csv
+Arunachal Pradesh,2024,Changlang,34613.49,31152.13,64.8,0.0,180.17,244.97,30898.92,0.79,Safe,compilation_2024_district.csv,csv
+Arunachal Pradesh,2024,East Kameng,18164.56,16348.11,94.1,0.0,14.36,108.46,16237.75,0.66,Safe,compilation_2024_district.csv,csv
+Arunachal Pradesh,2024,East Siang,87717.31,78569.38,110.42,4.2,63.67,178.27,78389.12,0.23,Safe,compilation_2024_district.csv,csv
+Arunachal Pradesh,2024,Lohit,123167.52,110570.56,34.36,8.4,227.86,270.62,110290.72,0.24,Safe,compilation_2024_district.csv,csv
+Arunachal Pradesh,2024,Lower Dibang Valley,79210.46,71289.41,216.5,0.0,31.41,247.91,71041.02,0.35,Safe,compilation_2024_district.csv,csv
+Arunachal Pradesh,2024,Lower Subansiri,6304.1,5508.04,16.83,0.0,22.28,39.11,5464.5,0.71,Safe,compilation_2024_district.csv,csv
+Arunachal Pradesh,2024,Papum Pare,14017.8,10099.43,15.36,25.29,105.06,145.71,9935.64,1.44,Safe,compilation_2024_district.csv,csv
+Arunachal Pradesh,2024,Tirap,10136.28,9122.65,6.25,0.0,48.8,55.04,9066.35,0.6,Safe,compilation_2024_district.csv,csv
+Arunachal Pradesh,2024,Upper Subansiri,2751.56,2476.39,16.64,0.9,3.62,21.16,2454.46,0.85,Safe,compilation_2024_district.csv,csv
+Arunachal Pradesh,2024,West Kameng,3496.46,3146.83,1.64,0.0,11.4,13.04,3133.47,0.41,Safe,compilation_2024_district.csv,csv
+Arunachal Pradesh,2024,West Siang,8124.65,7312.19,4.12,1.18,2.35,7.65,7304.49,0.1,Safe,compilation_2024_district.csv,csv
+Assam,2024,Baksa,146352.83,129294.81,2555.28,3.16,1995.31,4553.76,124693.76,3.52,Safe,compilation_2024_district.csv,csv
+Assam,2024,Barpeta,90731.04,77212.13,24373.44,14.35,3990.62,28378.4,48605.37,36.75,Safe,compilation_2024_district.csv,csv
+Assam,2024,Bongaigaon,55740.87,45942.16,10153.92,6.8,1675.55,11836.27,34015.23,25.76,Safe,compilation_2024_district.csv,csv
+Assam,2024,Cachar,92671.72,44091.6,1.68,30.77,1413.36,1445.78,42571.4,3.28,Safe,compilation_2024_district.csv,csv
+Assam,2024,Chirang,109201.28,96509.64,1518.72,4.82,946.19,2469.7,94016.07,2.56,Safe,compilation_2024_district.csv,csv
+Assam,2024,Darrang,57883.92,52246.11,15523.2,56.52,2113.2,17692.92,34426.18,33.86,Safe,compilation_2024_district.csv,csv
+Assam,2024,Dhemaji,143416.31,96856.15,3089.52,7.07,1510.12,4606.73,92171.08,4.76,Safe,compilation_2024_district.csv,csv
+Assam,2024,Dhubri,109873.67,98460.19,23600.64,28.3,4664.78,28293.72,69844.71,28.74,Safe,compilation_2024_district.csv,csv
+Assam,2024,Dibrugarh,149856.64,123459.91,5633.04,84.34,2689.97,8407.33,114980.67,6.81,Safe,compilation_2024_district.csv,csv
+Assam,2024,Dima Hasao,62959.28,56663.36,336.0,1.19,236.38,573.55,56082.24,1.01,Safe,compilation_2024_district.csv,csv
+Assam,2024,Goalpara,80904.38,58443.81,9972.48,47.29,2453.01,12472.77,45819.38,21.34,Safe,compilation_2024_district.csv,csv
+Assam,2024,Golaghat,109609.64,96995.62,3833.76,117.15,1994.85,5945.79,90992.02,6.13,Safe,compilation_2024_district.csv,csv
+Assam,2024,Hailakandi,30423.55,20875.97,5.04,0.0,536.22,541.26,20303.98,2.59,Safe,compilation_2024_district.csv,csv
+Assam,2024,Jorhat,129644.95,57513.74,5722.08,28.04,1388.05,7138.18,50347.46,12.41,Safe,compilation_2024_district.csv,csv
+Assam,2024,Kamrup,88478.49,67947.15,20233.92,282.7,3545.51,24062.15,43733.55,35.41,Safe,compilation_2024_district.csv,csv
+Assam,2024,Kamrup (M),29787.19,23368.47,1533.84,159.29,3615.69,5308.8,18036.25,22.72,Safe,compilation_2024_district.csv,csv
+Assam,2024,Karbi Anglong,133495.85,107228.31,1058.4,32.98,1947.07,3038.47,104104.88,2.83,Safe,compilation_2024_district.csv,csv
+Assam,2024,Karimganj,61189.62,32120.74,85.68,4.19,1325.94,1415.81,30626.7,4.41,Safe,compilation_2024_district.csv,csv
+Assam,2024,Kokrajhar,182091.82,157868.49,6328.56,0.0,1730.24,8058.83,149789.15,5.1,Safe,compilation_2024_district.csv,csv
+Assam,2024,Lakhimpur,118071.3,71550.94,4480.56,11.57,2433.85,6925.99,64521.62,9.68,Safe,compilation_2024_district.csv,csv
+Assam,2024,Morigaon,49041.17,37613.42,10822.56,14.75,2320.45,13157.78,24305.82,34.98,Safe,compilation_2024_district.csv,csv
+Assam,2024,Nagaon,139839.66,100132.97,27137.04,98.73,1805.12,29040.85,70984.95,29.0,Safe,compilation_2024_district.csv,csv
+Assam,2024,Nalbari,32904.81,29614.32,7479.36,36.9,398.28,7914.57,21689.03,26.73,Safe,compilation_2024_district.csv,csv
+Assam,2024,Sibsagar,111502.89,94436.53,2721.6,72.06,1759.44,4553.11,89847.27,4.82,Safe,compilation_2024_district.csv,csv
+Assam,2024,Sonitpur,176796.69,134894.37,8942.64,104.12,4011.17,13057.93,121687.45,9.68,Safe,compilation_2024_district.csv,csv
+Assam,2024,Tinsukia,156317.84,128496.94,4331.04,68.68,2070.0,6469.76,121950.81,5.03,Safe,compilation_2024_district.csv,csv
+Assam,2024,Udalguri,72345.81,49292.98,4569.6,62.68,1528.69,6160.97,43099.99,12.5,Safe,compilation_2024_district.csv,csv
+Bihar,2024,Araria,160169.89,145303.68,21401.4,114.93,10437.64,31953.96,113065.01,21.99,Safe,compilation_2024_district.csv,csv
+Bihar,2024,Arwal,21151.06,19119.92,6539.65,130.83,2541.86,9212.33,9786.17,48.18,Safe,compilation_2024_district.csv,csv
+Bihar,2024,Aurangabad,132525.79,119726.23,23972.95,2630.1,9270.83,35873.86,83149.07,29.96,Safe,compilation_2024_district.csv,csv
+Bihar,2024,Banka,70229.1,63632.68,17148.52,102.91,7163.41,24414.83,38662.85,38.37,Safe,compilation_2024_district.csv,csv
+Bihar,2024,Begusarai,56306.37,50675.69,24338.4,76.89,9811.2,34226.51,15692.38,67.54,Safe,compilation_2024_district.csv,csv
+Bihar,2024,Bhagalpur,78744.12,71315.39,19980.1,1197.15,7145.49,28322.76,42472.99,39.71,Safe,compilation_2024_district.csv,csv
+Bihar,2024,Bhojpur,87745.84,78971.26,30755.01,727.29,8813.23,40295.52,38165.82,51.03,Safe,compilation_2024_district.csv,csv
+Bihar,2024,Buxar,61806.05,56138.3,19695.0,494.28,5322.47,25511.78,30318.55,45.44,Safe,compilation_2024_district.csv,csv
+Bihar,2024,Darbhanga,77273.24,69980.65,26175.9,793.6,12973.61,39943.13,29390.66,57.08,Safe,compilation_2024_district.csv,csv
+Bihar,2024,East Champaran,193125.98,175758.62,50372.55,7188.84,18566.48,76127.87,98051.19,43.31,Safe,compilation_2024_district.csv,csv
+Bihar,2024,Gaya,132385.69,119480.56,48117.14,2009.51,15289.81,65416.38,53418.36,54.75,Safe,compilation_2024_district.csv,csv
+Bihar,2024,Gopalganj,106411.06,95892.6,44955.9,513.05,8533.3,54002.25,41518.89,56.32,Safe,compilation_2024_district.csv,csv
+Bihar,2024,Jamui,49758.68,45487.64,11867.69,14.75,6360.6,18243.03,28428.49,40.11,Safe,compilation_2024_district.csv,csv
+Bihar,2024,Jehanabad,32850.54,29704.79,20381.99,5.13,3593.27,23980.4,6557.15,80.73,Semi-Critical,compilation_2024_district.csv,csv
+Bihar,2024,Kaimur,82989.49,74894.61,26800.86,61.11,5725.62,32587.58,41879.54,43.51,Safe,compilation_2024_district.csv,csv
+Bihar,2024,Katihar,123369.77,111235.59,36735.84,157.03,10362.84,47255.67,63298.72,42.48,Safe,compilation_2024_district.csv,csv
+Bihar,2024,Khagaria,48992.15,44454.07,22362.98,17.79,5935.95,28316.72,15581.59,63.7,Safe,compilation_2024_district.csv,csv
+Bihar,2024,Kishanganj,64446.62,59241.4,14119.35,298.5,5983.59,20401.43,38271.38,34.44,Safe,compilation_2024_district.csv,csv
+Bihar,2024,Lakhisarai,41506.85,37503.18,7281.24,86.3,3432.89,10800.42,26462.36,28.8,Safe,compilation_2024_district.csv,csv
+Bihar,2024,Madhepura,108838.16,98390.31,31160.7,145.76,7409.01,38715.46,58946.4,39.35,Safe,compilation_2024_district.csv,csv
+Bihar,2024,Madhubani,142172.77,130565.01,36016.89,8715.0,15658.41,60390.32,69510.09,46.25,Safe,compilation_2024_district.csv,csv
+Bihar,2024,Munger,41606.24,37580.04,8283.5,749.28,4462.5,13495.25,23849.59,35.91,Safe,compilation_2024_district.csv,csv
+Bihar,2024,Muzaffarpur,124251.63,111999.92,56792.95,1389.68,16102.79,74285.42,37956.39,66.33,Safe,compilation_2024_district.csv,csv
+Bihar,2024,Nalanda,64006.53,58002.8,34276.49,2000.79,9291.53,45568.79,12632.27,78.56,Semi-Critical,compilation_2024_district.csv,csv
+Bihar,2024,Nawada,69330.78,62569.64,25166.4,83.6,5982.33,31232.3,31110.76,49.92,Safe,compilation_2024_district.csv,csv
+Bihar,2024,Patna,108385.83,98219.1,42257.58,1433.96,16758.19,60449.74,37595.63,61.55,Safe,compilation_2024_district.csv,csv
+Bihar,2024,Purnea,166768.51,151485.74,41442.0,1031.3,11082.33,53555.65,96983.31,35.35,Safe,compilation_2024_district.csv,csv
+Bihar,2024,Rohtas,118338.34,106504.5,24046.83,247.28,9480.89,33775.0,72212.62,31.71,Safe,compilation_2024_district.csv,csv
+Bihar,2024,Saharsa,69420.17,63652.19,17538.9,66.0,6237.65,23842.55,39339.09,37.46,Safe,compilation_2024_district.csv,csv
+Bihar,2024,Samastipur,89001.62,80434.25,40389.0,264.3,14531.02,55184.4,24310.5,68.61,Safe,compilation_2024_district.csv,csv
+Bihar,2024,Saran,111158.34,100266.08,29125.2,173.9,12918.61,42217.61,57300.97,42.11,Safe,compilation_2024_district.csv,csv
+Bihar,2024,Sheikhpura,18006.88,16331.26,7438.2,2.4,2077.34,9517.95,6697.75,58.28,Safe,compilation_2024_district.csv,csv
+Bihar,2024,Sheohar,18419.59,16711.28,7145.7,181.0,2336.8,9663.54,6860.43,57.83,Safe,compilation_2024_district.csv,csv
+Bihar,2024,Sitamarhi,67223.67,61797.85,17228.7,88.0,11891.92,29208.59,31610.2,47.26,Safe,compilation_2024_district.csv,csv
+Bihar,2024,Siwan,108238.91,97746.85,43973.72,218.81,10916.45,55108.97,41960.39,56.38,Safe,compilation_2024_district.csv,csv
+Bihar,2024,Supaul,107056.7,97479.47,24035.4,71.3,7801.84,31908.53,64893.93,32.73,Safe,compilation_2024_district.csv,csv
+Bihar,2024,Vaishali,80637.56,73084.5,33371.84,2263.29,11712.33,47347.44,26793.45,64.78,Safe,compilation_2024_district.csv,csv
+Bihar,2024,West Champaran,180218.03,164113.33,28437.72,4396.0,14384.02,47217.75,115608.39,28.77,Safe,compilation_2024_district.csv,csv
+Chhatisgarh,2024,Balod,39704.84,35865.84,24199.76,72.58,2259.42,26531.78,9598.22,73.98,Semi-Critical,compilation_2024_district.csv,csv
+Chhatisgarh,2024,Baloda Bazar,68640.64,61880.47,20954.05,1145.11,4522.3,26621.5,34581.0,43.02,Safe,compilation_2024_district.csv,csv
+Chhatisgarh,2024,Balrampur,51171.68,47173.5,10072.29,9.99,2074.99,12157.27,34890.56,25.77,Safe,compilation_2024_district.csv,csv
+Chhatisgarh,2024,Bastar,27119.93,24632.34,6061.61,72.29,2299.22,8433.11,16098.12,34.24,Safe,compilation_2024_district.csv,csv
+Chhatisgarh,2024,Bemetara,47347.03,42612.31,36869.55,212.3,2465.12,39546.94,4366.86,92.81,Critical,compilation_2024_district.csv,csv
+Chhatisgarh,2024,Bijapur,52213.44,46992.09,4243.84,1.91,680.59,4926.33,42034.47,10.48,Safe,compilation_2024_district.csv,csv
+Chhatisgarh,2024,Bilaspur,51191.36,46469.12,21566.19,664.59,5701.27,27932.02,19980.2,60.11,Safe,compilation_2024_district.csv,csv
+Chhatisgarh,2024,Dantewada,27660.46,24894.41,3652.09,158.45,778.79,4589.33,20263.87,18.44,Safe,compilation_2024_district.csv,csv
+Chhatisgarh,2024,Dhamtari,68188.12,61658.56,42872.68,78.99,2115.66,45067.33,16526.84,73.09,Semi-Critical,compilation_2024_district.csv,csv
+Chhatisgarh,2024,Durg,43104.62,39069.82,24015.02,408.38,4962.51,29385.91,10672.78,75.21,Semi-Critical,compilation_2024_district.csv,csv
+Chhatisgarh,2024,Gariaband,37293.7,33768.88,19665.59,17.24,1729.48,21412.31,12208.5,63.41,Safe,compilation_2024_district.csv,csv
+Chhatisgarh,2024,Gourela-Pendra-Marwahi,14360.24,13101.92,4016.68,1.62,1147.91,5166.22,7759.07,39.43,Safe,compilation_2024_district.csv,csv
+Chhatisgarh,2024,Janjgir-Champa,48642.04,44119.59,8143.85,231.79,2863.32,11238.96,32683.76,25.47,Safe,compilation_2024_district.csv,csv
+Chhatisgarh,2024,Jashpur,34847.14,32125.95,13239.81,29.64,2244.1,15513.57,16536.99,48.29,Safe,compilation_2024_district.csv,csv
+Chhatisgarh,2024,Kabirdham,73029.38,65726.44,36151.32,75.18,2576.21,38802.73,27631.68,59.04,Safe,compilation_2024_district.csv,csv
+Chhatisgarh,2024,Kanker,71203.49,65827.11,22734.24,30.55,2057.07,24821.88,40912.25,37.71,Safe,compilation_2024_district.csv,csv
+Chhatisgarh,2024,Khairagarh- Chhuikhadan_Gandai,19591.03,17837.85,10111.42,11.82,1085.67,11208.9,6553.04,62.84,Safe,compilation_2024_district.csv,csv
+Chhatisgarh,2024,Kondagaon,37523.89,35023.83,13506.65,21.75,1587.46,15115.87,20053.25,43.16,Safe,compilation_2024_district.csv,csv
+Chhatisgarh,2024,Korba,48556.07,45718.6,10260.7,2438.78,3646.02,16345.51,29139.9,35.75,Safe,compilation_2024_district.csv,csv
+Chhatisgarh,2024,Korea,14789.98,13798.26,5742.25,390.63,662.96,6795.84,6981.76,49.25,Safe,compilation_2024_district.csv,csv
+Chhatisgarh,2024,Mahasamund,102637.64,93824.38,53575.12,124.18,2917.58,56616.87,37047.14,60.34,Safe,compilation_2024_district.csv,csv
+Chhatisgarh,2024,Manendragarh- Chirmiri_Bharatpur,51118.89,46722.49,7737.71,720.69,1101.72,9560.12,37127.94,20.46,Safe,compilation_2024_district.csv,csv
+Chhatisgarh,2024,Mohla- Manpur_Ambagarhchowki,16891.41,15202.26,5107.48,31.5,742.76,5881.72,9295.49,38.69,Safe,compilation_2024_district.csv,csv
+Chhatisgarh,2024,Mungeli,26898.68,24554.8,9315.57,30.68,1919.55,11265.81,12971.56,45.88,Safe,compilation_2024_district.csv,csv
+Chhatisgarh,2024,Narayanpur,26885.23,24506.5,1393.87,10.65,392.72,1797.25,22689.96,7.33,Safe,compilation_2024_district.csv,csv
+Chhatisgarh,2024,Raigarh,42018.31,38311.02,10689.7,2666.41,3144.87,16500.96,21652.65,43.07,Safe,compilation_2024_district.csv,csv
+Chhatisgarh,2024,Raipur,50943.22,46019.71,17943.08,1896.52,7387.33,27226.94,19060.3,59.16,Safe,compilation_2024_district.csv,csv
+Chhatisgarh,2024,Rajnandgaon,38639.26,35202.83,20995.43,228.59,3221.6,24445.65,9898.15,69.44,Safe,compilation_2024_district.csv,csv
+Chhatisgarh,2024,Sakti,32998.06,29846.93,12286.55,8.87,1939.26,14234.66,15465.06,47.69,Safe,compilation_2024_district.csv,csv
+Chhatisgarh,2024,Sarangarh-Bilairagh,24740.76,22795.8,6980.99,45.46,1848.62,8875.05,13741.37,38.93,Safe,compilation_2024_district.csv,csv
+Chhatisgarh,2024,Sukma,46159.39,41543.45,1945.34,1.6,621.41,2568.36,38959.89,6.18,Safe,compilation_2024_district.csv,csv
+Chhatisgarh,2024,Surajpur,39830.82,37019.63,19533.56,955.05,2188.08,22676.75,14232.91,61.26,Safe,compilation_2024_district.csv,csv
+Chhatisgarh,2024,Surguja,42413.31,38887.19,15102.93,1059.23,2330.79,18492.95,20303.64,47.56,Safe,compilation_2024_district.csv,csv
+Goa,2024,Goa North,16576.75,13261.4,1675.35,105.55,1801.48,3582.4,9615.73,27.01,Safe,compilation_2024_district.csv,csv
+Goa,2024,South Goa,21919.13,17535.31,926.37,375.44,2171.56,3473.36,13985.64,19.81,Safe,compilation_2024_district.csv,csv
+Gujarat,2024,Ahmedabad,45801.23,42252.27,25238.5,4831.6,1038.95,31109.04,13353.84,73.63,Semi-Critical,compilation_2024_district.csv,csv
+Gujarat,2024,Amreli,150145.76,142638.45,77626.4,120.79,1207.64,78954.83,63661.11,55.35,Safe,compilation_2024_district.csv,csv
+Gujarat,2024,Anand,118388.98,108872.88,26110.0,330.42,3587.39,30027.83,78742.59,27.58,Safe,compilation_2024_district.csv,csv
+Gujarat,2024,Arvalli,92614.24,87983.52,35456.4,23.57,2060.98,37540.96,50359.22,42.67,Safe,compilation_2024_district.csv,csv
+Gujarat,2024,Banaskantha,131289.23,118160.28,137201.3,102.46,4264.02,141567.8,11934.72,119.81,Over-Exploited,compilation_2024_district.csv,csv
+Gujarat,2024,Bharuch,69396.9,63848.5,14288.9,880.96,1836.73,17006.6,46786.92,26.64,Safe,compilation_2024_district.csv,csv
+Gujarat,2024,Bhavnagar,113827.04,108135.67,42949.2,37.64,3194.06,46180.9,61826.62,42.71,Safe,compilation_2024_district.csv,csv
+Gujarat,2024,Botad,43735.23,41548.45,22817.9,16.9,907.44,23742.25,17769.8,57.14,Safe,compilation_2024_district.csv,csv
+Gujarat,2024,Chhota Udepur,62996.58,56696.9,22300.8,1.0,2237.97,24539.77,32083.08,43.28,Safe,compilation_2024_district.csv,csv
+Gujarat,2024,Dahod,37231.92,33845.95,10539.2,3.01,2310.58,12852.78,20778.97,37.97,Safe,compilation_2024_district.csv,csv
+Gujarat,2024,Dang,37748.46,33973.62,4053.7,1.28,494.57,4549.55,29395.83,13.39,Safe,compilation_2024_district.csv,csv
+Gujarat,2024,Devbhumi Dwarka,43997.74,41797.85,26738.6,215.3,1582.07,28535.96,13213.2,68.27,Safe,compilation_2024_district.csv,csv
+Gujarat,2024,Gandhinagar,64955.89,59459.84,58919.5,765.78,1365.0,61050.26,6419.36,102.67,Over-Exploited,compilation_2024_district.csv,csv
+Gujarat,2024,Gir Somnath,76951.07,70826.98,30463.1,264.75,3001.05,33728.9,37017.21,47.62,Safe,compilation_2024_district.csv,csv
+Gujarat,2024,Jamnagar,143398.27,136228.35,52152.1,58.13,2425.87,54636.14,81517.53,40.11,Safe,compilation_2024_district.csv,csv
+Gujarat,2024,Junagadh,160529.83,152503.32,66244.9,139.12,3164.34,69548.36,82706.82,45.6,Safe,compilation_2024_district.csv,csv
+Gujarat,2024,Kachchh,99997.97,91049.98,47921.5,554.37,1082.63,49558.48,42668.65,54.43,Safe,compilation_2024_district.csv,csv
+Gujarat,2024,Kheda,87121.89,79371.38,27105.0,655.62,2888.16,30648.78,48638.5,38.61,Safe,compilation_2024_district.csv,csv
+Gujarat,2024,Mahesana,82108.16,73897.33,78787.4,805.32,1450.22,81042.94,4875.91,109.67,Over-Exploited,compilation_2024_district.csv,csv
+Gujarat,2024,Mahisagar,34004.55,30604.1,14097.8,21.47,905.57,15024.83,15543.24,49.09,Safe,compilation_2024_district.csv,csv
+Gujarat,2024,Morbi,70849.1,66233.99,32060.1,212.91,1465.45,33738.45,32422.98,50.94,Safe,compilation_2024_district.csv,csv
+Gujarat,2024,Narmada,41679.88,38693.14,23847.8,38.33,545.9,24432.04,14242.07,63.14,Safe,compilation_2024_district.csv,csv
+Gujarat,2024,Navsari,80351.74,74959.84,19285.8,157.63,2691.86,22135.31,52776.76,29.53,Safe,compilation_2024_district.csv,csv
+Gujarat,2024,Panchmahal,57739.99,53877.92,11054.1,287.52,1541.36,12882.98,40926.03,23.91,Safe,compilation_2024_district.csv,csv
+Gujarat,2024,Patan,39256.73,36035.08,39429.1,40.03,927.54,40396.66,465.26,112.1,Over-Exploited,compilation_2024_district.csv,csv
+Gujarat,2024,Porbandar,22738.08,21206.22,11366.8,147.81,522.88,12037.49,9158.27,56.76,Safe,compilation_2024_district.csv,csv
+Gujarat,2024,Rajkot,172425.6,163804.34,104804.2,194.62,2555.87,107554.69,56117.71,65.66,Safe,compilation_2024_district.csv,csv
+Gujarat,2024,Sabarkantha,84619.96,76157.96,52489.48,323.23,2055.75,54868.46,22813.47,72.05,Semi-Critical,compilation_2024_district.csv,csv
+Gujarat,2024,Surat,146798.86,134468.93,31880.1,6082.09,19059.92,57022.1,80223.31,42.41,Safe,compilation_2024_district.csv,csv
+Gujarat,2024,Surendranagar,80800.14,76058.35,35705.9,353.6,1275.72,37335.2,38674.38,49.09,Safe,compilation_2024_district.csv,csv
+Gujarat,2024,Tapi,78513.6,70815.24,22555.8,67.53,504.74,23128.06,47327.84,32.66,Safe,compilation_2024_district.csv,csv
+Gujarat,2024,Vadodara,109303.96,102632.67,59413.7,2630.94,6601.44,68646.06,35103.28,66.89,Safe,compilation_2024_district.csv,csv
+Gujarat,2024,Valsad,76901.69,69211.53,15732.2,368.18,4370.28,20470.65,48502.59,29.58,Safe,compilation_2024_district.csv,csv
+Haryana,2024,Ambala,43762.73,39386.46,35677.36,7575.0,6915.1,50167.46,1314.52,127.37,Over-Exploited,compilation_2024_district.csv,csv
+Haryana,2024,Bhiwani,44213.37,39792.04,38885.89,1993.2,767.6,41646.69,9102.87,104.66,Over-Exploited,compilation_2024_district.csv,csv
+Haryana,2024,Charkhi Dadri,24809.71,22328.73,23033.78,28.0,1253.5,24315.28,7958.05,108.9,Over-Exploited,compilation_2024_district.csv,csv
+Haryana,2024,Faridabad,14355.66,13094.56,14148.07,5104.0,4434.37,23686.45,260.26,180.89,Over-Exploited,compilation_2024_district.csv,csv
+Haryana,2024,Fatehabad,64784.27,58305.84,101448.09,98.2,1651.04,103197.33,514.74,176.99,Over-Exploited,compilation_2024_district.csv,csv
+Haryana,2024,Gurgaon,22487.6,20333.39,20980.7,17117.17,5164.97,43262.85,0.0,212.77,Over-Exploited,compilation_2024_district.csv,csv
+Haryana,2024,Hisar,61857.36,56893.61,49830.75,230.22,366.2,50427.17,14471.95,88.63,Semi-Critical,compilation_2024_district.csv,csv
+Haryana,2024,Jhajjar,48059.92,44429.79,22140.2,115.0,408.15,22663.35,21766.44,51.01,Safe,compilation_2024_district.csv,csv
+Haryana,2024,Jind,86136.65,78270.64,86124.82,612.26,1954.54,88691.63,6595.39,113.31,Over-Exploited,compilation_2024_district.csv,csv
+Haryana,2024,Kaithal,47002.39,42302.15,77138.99,633.75,2702.33,80475.07,0.0,190.24,Over-Exploited,compilation_2024_district.csv,csv
+Haryana,2024,Karnal,117608.2,105847.37,172316.96,3603.45,8100.38,184020.79,0.0,173.85,Over-Exploited,compilation_2024_district.csv,csv
+Haryana,2024,Kurukshetra,40990.15,37088.56,68017.9,12575.88,4125.0,84718.78,0.0,228.42,Over-Exploited,compilation_2024_district.csv,csv
+Haryana,2024,Mahendragarh,22400.92,20160.81,26081.16,31.08,3221.08,29333.32,249.8,145.5,Over-Exploited,compilation_2024_district.csv,csv
+Haryana,2024,Mewat,18383.27,16544.94,10488.38,19.91,2062.87,12571.16,4649.46,75.98,Semi-Critical,compilation_2024_district.csv,csv
+Haryana,2024,Palwal,43255.63,39240.63,34078.33,732.5,2263.33,37074.16,7223.11,94.48,Critical,compilation_2024_district.csv,csv
+Haryana,2024,Panchkula,14569.73,13433.49,7133.21,90.0,1143.18,8366.39,5067.1,62.28,Safe,compilation_2024_district.csv,csv
+Haryana,2024,Panipat,51405.7,46265.14,97545.74,2768.0,2443.48,102757.22,0.0,222.11,Over-Exploited,compilation_2024_district.csv,csv
+Haryana,2024,Rewari,28966.25,26401.64,31590.68,1452.0,1995.45,35038.13,233.96,132.71,Over-Exploited,compilation_2024_district.csv,csv
+Haryana,2024,Rohtak,35573.7,32016.33,15684.24,166.06,523.22,16373.52,15642.81,51.14,Safe,compilation_2024_district.csv,csv
+Haryana,2024,Sirsa,61801.14,56574.58,84597.76,266.07,1476.33,86340.16,1774.06,152.61,Over-Exploited,compilation_2024_district.csv,csv
+Haryana,2024,Sonipat,79146.4,72508.91,65960.54,939.29,8951.35,75851.18,9806.63,104.61,Over-Exploited,compilation_2024_district.csv,csv
+Haryana,2024,Yamuna Nagar,60033.38,54637.95,63967.78,2340.0,5072.96,71380.73,3547.79,130.64,Over-Exploited,compilation_2024_district.csv,csv
+Himachal Pradesh,2024,Kangra,55391.57,49852.42,5915.44,40.71,5361.09,11317.24,38535.18,22.70148571,Safe,compilation_2024_district.csv,csv
+Himachal Pradesh,2024,Mandi,7936.78,7143.09,277.8,0.0,886.77,1164.57,5978.52,16.30344851,Safe,compilation_2024_district.csv,csv
+Himachal Pradesh,2024,Sirmaur,10357.23,9407.72,726.52,492.0,970.12,2188.64,7219.08,23.26429783,Safe,compilation_2024_district.csv,csv
+Himachal Pradesh,2024,Solan,16036.23,15234.42,2651.37,4917.46,1250.88,8819.71,6414.71,57.89331002,Safe,compilation_2024_district.csv,csv
+Himachal Pradesh,2024,Una,21555.19,19399.67,8948.96,219.01,3192.83,12360.8,7038.87,63.71654776,Safe,compilation_2024_district.csv,csv
+Jharkhand,2024,Bokaro,20969.51,19370.16,2393.0,2057.92,4385.1,8836.03,11106.57,45.62,Safe,compilation_2024_district.csv,csv
+Jharkhand,2024,Chatra,26225.92,24472.9,6228.5,1115.22,1931.2,9274.93,15188.7,37.9,Safe,compilation_2024_district.csv,csv
+Jharkhand,2024,Deoghar,17182.23,16086.39,5456.5,87.66,2873.89,8418.04,7654.56,52.33,Safe,compilation_2024_district.csv,csv
+Jharkhand,2024,Dhanbad,28066.55,25856.12,2962.0,10143.34,5892.49,18997.83,6975.33,73.48,Semi-Critical,compilation_2024_district.csv,csv
+Jharkhand,2024,Dumka,28427.99,26184.59,3749.75,23.62,2453.89,6227.25,19945.56,23.78,Safe,compilation_2024_district.csv,csv
+Jharkhand,2024,East Singhbhum,28099.77,25872.41,1860.0,758.04,4996.45,7614.49,18978.12,29.43,Safe,compilation_2024_district.csv,csv
+Jharkhand,2024,Garhwa,29989.55,27371.69,7531.88,60.53,2328.64,9921.05,17439.51,36.25,Safe,compilation_2024_district.csv,csv
+Jharkhand,2024,Giridih,43228.35,40030.99,9022.88,1561.76,4568.3,15152.91,24856.2,37.85,Safe,compilation_2024_district.csv,csv
+Jharkhand,2024,Godda,22852.29,21192.96,1869.0,258.6,2422.79,4550.41,16630.9,21.47,Safe,compilation_2024_district.csv,csv
+Jharkhand,2024,Gumla,35377.6,32362.62,3789.5,12.54,1801.44,5603.44,26750.54,17.31,Safe,compilation_2024_district.csv,csv
+Jharkhand,2024,Hazaribagh,35106.35,32028.95,7851.38,470.25,3324.33,11645.93,20367.1,36.36,Safe,compilation_2024_district.csv,csv
+Jharkhand,2024,Jamtara,9175.48,8446.5,2280.25,10.16,1483.28,3773.71,4665.68,44.68,Safe,compilation_2024_district.csv,csv
+Jharkhand,2024,Khunti,13711.21,12598.28,2385.0,12.59,993.42,3391.01,9202.51,26.92,Safe,compilation_2024_district.csv,csv
+Jharkhand,2024,Koderma,6752.45,6208.74,2591.88,98.94,1390.94,4081.75,2120.31,65.74,Safe,compilation_2024_district.csv,csv
+Jharkhand,2024,Latehar,24674.82,22580.63,5109.0,105.74,1351.46,6566.2,16007.94,29.08,Safe,compilation_2024_district.csv,csv
+Jharkhand,2024,Lohardaga,19845.81,17861.22,1833.5,8.17,874.6,2716.28,15140.75,15.21,Safe,compilation_2024_district.csv,csv
+Jharkhand,2024,Pakur,26824.63,24142.16,1911.5,28.46,1525.92,3465.89,20668.94,14.36,Safe,compilation_2024_district.csv,csv
+Jharkhand,2024,Palamau,34280.36,31405.71,7094.5,217.36,3663.98,10975.84,20412.31,34.95,Safe,compilation_2024_district.csv,csv
+Jharkhand,2024,Ramgarh,11406.96,10569.74,1457.0,2901.56,1996.45,6355.02,4253.15,60.12,Safe,compilation_2024_district.csv,csv
+Jharkhand,2024,Ranchi,40611.01,36933.25,9322.13,1694.99,6109.02,17126.13,19777.86,46.37,Safe,compilation_2024_district.csv,csv
+Jharkhand,2024,Sahebganj,31103.14,28152.76,2207.0,50.29,2190.05,4447.33,23694.93,15.8,Safe,compilation_2024_district.csv,csv
+Jharkhand,2024,Saraikela Kharsawan,18490.03,17083.27,1099.5,527.18,2100.37,3727.05,13346.15,21.82,Safe,compilation_2024_district.csv,csv
+Jharkhand,2024,Simdega,25260.15,23110.73,2034.0,0.0,1114.74,3148.74,19956.64,13.62,Safe,compilation_2024_district.csv,csv
+Jharkhand,2024,West Singhbhum,50395.65,45832.74,2025.5,29.84,2865.92,4921.27,40897.72,10.74,Safe,compilation_2024_district.csv,csv
+Karnataka,2024,Bagalkot,65347.16,58812.48,45158.602,41.0625,4449.98977,49649.63,23912.94,84.4202285,Semi-Critical,compilation_2024_district.csv,csv
+Karnataka,2024,Ballari,68859.97,61973.96,14059.0,471.298837,1970.38111,16500.68,45644.7,26.62518258,Safe,compilation_2024_district.csv,csv
+Karnataka,2024,Belagavi,120115.28,108655.71,65241.4,232.188346,12622.3057,78095.88,37253.55,71.87462122,Semi-Critical,compilation_2024_district.csv,csv
+Karnataka,2024,Bengaluru (Rural),17502.65,15752.4,19494.5759,1053.24473,2616.65963,23164.46,0.0,147.0535284,Over-Exploited,compilation_2024_district.csv,csv
+Karnataka,2024,Bengaluru (Urban),31739.53,28565.58,24542.85,12714.33,16075.316,53332.51,0.0,186.7020029,Over-Exploited,compilation_2024_district.csv,csv
+Karnataka,2024,Bidar,37486.63,33757.1,16031.74,56.14,4307.06391,20394.95,13297.96,60.41677158,Safe,compilation_2024_district.csv,csv
+Karnataka,2024,Chamarajanagara,37564.2,34136.97,30145.875,29.40858,2618.52134,32793.77,4121.68,96.06526297,Critical,compilation_2024_district.csv,csv
+Karnataka,2024,Chikkaballapura,33957.01,30561.29,47097.57,105.16336,3019.28555,50221.99,0.0,164.3320357,Over-Exploited,compilation_2024_district.csv,csv
+Karnataka,2024,Chikkamagaluru,67574.75,60817.27,31303.7,0.152354,2505.82286,33809.68,28144.5,55.59223556,Safe,compilation_2024_district.csv,csv
+Karnataka,2024,Chitradurga,39846.07,35861.46,47773.86,95.61,3928.80613,51798.27,661.19,144.4399364,Over-Exploited,compilation_2024_district.csv,csv
+Karnataka,2024,Dakshina Kannada,74886.61,67397.96,24647.0495,53.1234688,5152.37101,29852.52,37285.17,44.29291332,Safe,compilation_2024_district.csv,csv
+Karnataka,2024,Davanagere,61541.69,55387.52,46346.7,229.086783,3653.66832,50229.48,18435.54,90.68736062,Critical,compilation_2024_district.csv,csv
+Karnataka,2024,Dharwad,32392.34,29153.1,14323.01,98.975,1705.96383,16127.94,12983.61,55.3215267,Safe,compilation_2024_district.csv,csv
+Karnataka,2024,Gadag,33195.08,29875.57,23598.4,27.6807134,673.079856,24299.19,7593.49,81.33464901,Semi-Critical,compilation_2024_district.csv,csv
+Karnataka,2024,Hassan,85080.1,76572.08,49111.7229,39.132855,1165.32386,50316.17,31439.76,65.71085701,Safe,compilation_2024_district.csv,csv
+Karnataka,2024,Haveri,57243.94,51519.57,34341.88,73.015695,1985.43915,36400.31,17015.03,70.65336531,Semi-Critical,compilation_2024_district.csv,csv
+Karnataka,2024,Kalburgi,71882.43,64712.9,20875.0684,47.7,7253.6742,28176.45,36732.61,43.54070054,Safe,compilation_2024_district.csv,csv
+Karnataka,2024,Kodagu,24292.59,21995.53,6764.69,99.9735,929.629907,7794.32,14174.61,35.43592721,Safe,compilation_2024_district.csv,csv
+Karnataka,2024,Kolara,41208.42,37087.58,67392.97,172.84,4143.49347,71709.3,0.0,193.3512513,Over-Exploited,compilation_2024_district.csv,csv
+Karnataka,2024,Koppal,65162.22,58646.01,34245.4741,178.03436,2792.98584,37216.5,25992.01,63.45956016,Safe,compilation_2024_district.csv,csv
+Karnataka,2024,Mandya,72048.61,64983.63,37466.8445,67.4239,3950.93454,41485.24,26807.73,63.83952389,Safe,compilation_2024_district.csv,csv
+Karnataka,2024,Mysuru,68839.68,61955.7,27554.3326,92.6863683,4312.78718,31959.81,29777.05,51.58493892,Safe,compilation_2024_district.csv,csv
+Karnataka,2024,Raichur,79221.11,71350.36,30341.1579,173.35,3304.91006,33819.44,38907.52,47.39911614,Safe,compilation_2024_district.csv,csv
+Karnataka,2024,Ramanagara,47973.65,43176.27,38267.3363,884.88,3134.37607,42286.6,3313.01,97.93944683,Critical,compilation_2024_district.csv,csv
+Karnataka,2024,Shivamogga,110362.18,99325.95,37864.7678,266.38,2696.57673,40827.72,60205.01,41.10478682,Safe,compilation_2024_district.csv,csv
+Karnataka,2024,Tumakuru,84748.09,76273.27,63367.2416,141.045,5792.20924,69300.46,15943.85,90.85812107,Critical,compilation_2024_district.csv,csv
+Karnataka,2024,Udupi,51877.72,46689.95,13903.75,57.303,2110.31685,16071.36,30584.28,34.42145472,Safe,compilation_2024_district.csv,csv
+Karnataka,2024,Uttara Kannada,91516.4,82649.02,23438.1814,23.7221949,3147.01927,26608.93,55992.15,32.19509439,Safe,compilation_2024_district.csv,csv
+Karnataka,2024,Vijayanagara,40054.63,36049.18,30210.0,32.1597496,1572.63988,31814.78,7129.98,88.25382436,Semi-Critical,compilation_2024_district.csv,csv
+Karnataka,2024,Vijayapura,100349.67,90314.67,33931.15,26.4625,5072.57546,39030.21,52432.78,43.21580315,Safe,compilation_2024_district.csv,csv
+Karnataka,2024,Yadgir,59712.65,54050.99,16047.65,1167.45,3067.15095,20282.24,34410.74,37.52427106,Safe,compilation_2024_district.csv,csv
+Kerala,2024,Alappuzha,38652.12,35637.41,3737.24,261.52,10259.14,14257.91,21183.76,40.01,Safe,compilation_2024_district.csv,csv
+Kerala,2024,Ernakulam,52318.17,47195.15,7933.27,220.75,15247.35,23401.37,20033.69,49.58,Safe,compilation_2024_district.csv,csv
+Kerala,2024,Idukki,21271.29,19144.17,6066.22,13.27,4047.48,10126.96,8949.59,52.9,Safe,compilation_2024_district.csv,csv
+Kerala,2024,Kannur,45121.72,40609.53,8149.02,48.72,11984.61,20182.31,18219.94,49.7,Safe,compilation_2024_district.csv,csv
+Kerala,2024,Kasargod,35227.6,31704.84,15371.64,22.76,7745.39,23139.78,5781.15,72.99,Semi-Critical,compilation_2024_district.csv,csv
+Kerala,2024,Kollam,37455.95,33809.73,4843.89,22.28,12096.87,16963.06,16333.94,50.17,Safe,compilation_2024_district.csv,csv
+Kerala,2024,Kottayam,41653.69,37768.01,4897.69,15.81,8895.35,13808.85,23670.99,36.56,Safe,compilation_2024_district.csv,csv
+Kerala,2024,Kozhikkode,34914.08,31422.68,4344.7,7.09,15128.77,19480.57,7434.56,62.0,Safe,compilation_2024_district.csv,csv
+Kerala,2024,Malappuram,52693.23,47560.02,9214.83,6.04,25590.55,34811.41,10735.33,73.19,Semi-Critical,compilation_2024_district.csv,csv
+Kerala,2024,Palakkad,64453.23,58416.54,17634.8,612.77,16057.64,34305.25,19891.98,58.73,Safe,compilation_2024_district.csv,csv
+Kerala,2024,Pathanamthitta,26299.94,23773.45,3776.15,4.07,3869.51,7649.73,15797.24,32.18,Safe,compilation_2024_district.csv,csv
+Kerala,2024,Thiruvananthapuram,29238.17,26767.67,4892.46,7.09,12784.77,17684.3,8299.79,66.07,Safe,compilation_2024_district.csv,csv
+Kerala,2024,Thrissur,63934.0,57841.72,19901.98,39.11,14531.16,34472.21,20773.29,59.6,Safe,compilation_2024_district.csv,csv
+Kerala,2024,Wayanad,23684.11,21315.69,1324.38,1.84,4277.88,5604.11,14941.99,26.29,Safe,compilation_2024_district.csv,csv
+Madhya Pradesh,2024,Agar Malwa,43629.7,41448.22,35621.94,4.03,1690.98,37316.95,6494.77,90.03,Critical,compilation_2024_district.csv,csv
+Madhya Pradesh,2024,Alirajpur,23164.06,22005.87,7179.84,0.0,1941.16,9120.99,12776.62,41.45,Safe,compilation_2024_district.csv,csv
+Madhya Pradesh,2024,Anuppur,29724.64,28238.41,1612.94,3929.08,1579.21,7121.24,21073.35,25.22,Safe,compilation_2024_district.csv,csv
+Madhya Pradesh,2024,Ashoknagar,38939.53,36992.54,21281.99,1.41,1850.05,23133.45,13781.29,62.54,Safe,compilation_2024_district.csv,csv
+Madhya Pradesh,2024,Balaghat,76412.42,71905.86,12419.39,431.08,3896.21,16746.73,55036.95,23.29,Safe,compilation_2024_district.csv,csv
+Madhya Pradesh,2024,Barwani,56388.27,53282.74,33481.77,37.99,3805.06,37324.82,20165.44,70.05,Semi-Critical,compilation_2024_district.csv,csv
+Madhya Pradesh,2024,Betul,105478.8,100139.54,44828.01,168.93,3772.6,48769.53,51225.09,48.7,Safe,compilation_2024_district.csv,csv
+Madhya Pradesh,2024,Bhind,95935.79,90366.5,25562.24,248.88,3611.85,29422.96,60797.22,32.56,Safe,compilation_2024_district.csv,csv
+Madhya Pradesh,2024,Bhopal,39529.8,37553.3,23716.8,850.93,5208.8,29776.53,7401.01,79.29,Semi-Critical,compilation_2024_district.csv,csv
+Madhya Pradesh,2024,Burhanpur,36028.68,34227.25,22734.81,71.04,1758.24,24564.09,9562.26,71.77,Semi-Critical,compilation_2024_district.csv,csv
+Madhya Pradesh,2024,Chhatarpur,88202.86,83792.73,50530.58,86.4,3156.06,53773.06,29851.6,64.17,Safe,compilation_2024_district.csv,csv
+Madhya Pradesh,2024,Chhindwara,108033.77,101671.1,56874.7,589.63,5468.52,62932.85,38531.8,61.9,Safe,compilation_2024_district.csv,csv
+Madhya Pradesh,2024,Damoh,39610.05,37629.53,19318.45,299.37,2365.48,21983.32,15276.5,58.42,Safe,compilation_2024_district.csv,csv
+Madhya Pradesh,2024,Datia,49572.42,47093.81,15236.18,33.36,1795.96,17065.49,29929.74,36.24,Safe,compilation_2024_district.csv,csv
+Madhya Pradesh,2024,Dewas,87896.95,83477.67,61449.3,98.91,4366.06,65914.28,19074.95,78.96,Semi-Critical,compilation_2024_district.csv,csv
+Madhya Pradesh,2024,Dhar,138112.22,131206.6,79655.82,635.01,6179.37,86470.19,55811.67,65.9,Safe,compilation_2024_district.csv,csv
+Madhya Pradesh,2024,Dindori,32837.35,31195.49,2404.67,0.18,1879.76,4284.61,26804.21,13.73,Safe,compilation_2024_district.csv,csv
+Madhya Pradesh,2024,Guna,89336.62,84869.77,51993.51,259.91,2574.4,54827.81,29900.38,64.6,Safe,compilation_2024_district.csv,csv
+Madhya Pradesh,2024,Gwalior,81243.99,77181.79,19950.6,293.43,5588.09,25832.14,50934.52,33.47,Safe,compilation_2024_district.csv,csv
+Madhya Pradesh,2024,Harda,47713.72,45328.04,15039.86,16.17,1264.22,16320.27,28941.13,36.0,Safe,compilation_2024_district.csv,csv
+Madhya Pradesh,2024,Hoshangabad,186769.35,177429.31,42462.04,18.64,2279.07,44759.7,132592.88,25.23,Safe,compilation_2024_district.csv,csv
+Madhya Pradesh,2024,Indore,57203.68,54343.51,54959.35,1572.62,8048.34,64580.35,2311.99,118.84,Over-Exploited,compilation_2024_district.csv,csv
+Madhya Pradesh,2024,Jabalpur,64396.35,61176.52,26415.23,319.91,5849.62,32584.75,28076.14,53.26,Safe,compilation_2024_district.csv,csv
+Madhya Pradesh,2024,Jhabua,27241.5,25879.42,8080.86,6.4,2871.75,10959.0,14644.32,42.35,Safe,compilation_2024_district.csv,csv
+Madhya Pradesh,2024,Katni,41514.03,39438.3,14753.22,1147.02,2834.24,18734.47,20541.96,47.5,Safe,compilation_2024_district.csv,csv
+Madhya Pradesh,2024,Khandwa,122819.22,113880.01,42142.41,50.96,3108.71,45302.1,68509.85,39.78,Safe,compilation_2024_district.csv,csv
+Madhya Pradesh,2024,Khargone,101027.65,95285.05,37891.56,78.26,4592.94,42562.7,52448.68,44.67,Safe,compilation_2024_district.csv,csv
+Madhya Pradesh,2024,Mandla,47645.74,45263.46,7366.33,9.47,2575.36,9951.18,35197.14,21.99,Safe,compilation_2024_district.csv,csv
+Madhya Pradesh,2024,Mandsaur,69349.63,65882.14,63526.84,43.65,3501.81,67072.34,7109.59,101.81,Over-Exploited,compilation_2024_district.csv,csv
+Madhya Pradesh,2024,Morena,71133.19,67576.52,22551.14,403.02,5980.91,28935.1,38273.92,42.82,Safe,compilation_2024_district.csv,csv
+Madhya Pradesh,2024,Narsinghpur,126082.37,119778.25,75865.53,199.66,2375.72,78440.93,41260.09,65.49,Safe,compilation_2024_district.csv,csv
+Madhya Pradesh,2024,Neemuch,39149.19,37191.72,35880.15,90.66,1789.71,37760.5,2715.49,101.53,Over-Exploited,compilation_2024_district.csv,csv
+Madhya Pradesh,2024,Niwari,20177.35,19168.47,11720.74,5.79,1161.54,12888.07,6102.63,67.24,Safe,compilation_2024_district.csv,csv
+Madhya Pradesh,2024,Panna,54691.37,51956.8,16209.98,211.12,2515.76,18936.85,32900.13,36.45,Safe,compilation_2024_district.csv,csv
+Madhya Pradesh,2024,Raisen,97481.6,91974.88,43361.56,612.59,3481.37,47455.51,44273.2,51.6,Safe,compilation_2024_district.csv,csv
+Madhya Pradesh,2024,Rajgarh,94350.08,89632.58,75135.42,2.14,4203.28,79340.82,11122.25,88.52,Semi-Critical,compilation_2024_district.csv,csv
+Madhya Pradesh,2024,Ratlam,83301.77,78884.9,101095.41,41.35,4595.41,105732.16,2549.7,134.03,Over-Exploited,compilation_2024_district.csv,csv
+Madhya Pradesh,2024,Rewa,54271.27,51557.71,22214.87,185.73,5776.02,28176.64,22972.04,54.65,Safe,compilation_2024_district.csv,csv
+Madhya Pradesh,2024,Sagar,109286.49,103451.02,57090.19,153.3,3861.93,61105.44,42117.73,59.07,Safe,compilation_2024_district.csv,csv
+Madhya Pradesh,2024,Satna,77988.75,74089.29,41109.52,1638.59,4841.04,47589.17,28506.8,64.23,Safe,compilation_2024_district.csv,csv
+Madhya Pradesh,2024,Sehore,71568.87,67990.43,39797.08,134.38,2569.43,42500.94,25343.95,62.51,Safe,compilation_2024_district.csv,csv
+Madhya Pradesh,2024,Seoni,71843.2,68251.02,26088.92,12.37,3378.26,29479.52,38617.05,43.19,Safe,compilation_2024_district.csv,csv
+Madhya Pradesh,2024,Shahdol,51684.86,49100.59,3434.96,1676.23,2340.51,7451.7,41548.93,15.18,Safe,compilation_2024_district.csv,csv
+Madhya Pradesh,2024,Shajapur,56585.38,53756.12,53723.12,55.11,2209.85,55988.06,2526.71,104.15,Over-Exploited,compilation_2024_district.csv,csv
+Madhya Pradesh,2024,Sheopur,55752.71,51351.73,17771.7,44.79,1850.65,19667.14,31566.72,38.3,Safe,compilation_2024_district.csv,csv
+Madhya Pradesh,2024,Shivpuri,89022.38,82707.48,50476.25,42.99,4752.26,55271.56,27139.32,66.83,Safe,compilation_2024_district.csv,csv
+Madhya Pradesh,2024,Sidhi,30358.83,28840.9,7841.48,88.26,2962.05,10891.78,17753.65,37.77,Safe,compilation_2024_district.csv,csv
+Madhya Pradesh,2024,Singrauli,37029.66,35178.18,9030.34,2222.25,2713.48,13966.08,20979.83,39.7,Safe,compilation_2024_district.csv,csv
+Madhya Pradesh,2024,Tikamgarh,40862.48,38819.36,27233.29,0.0,3163.53,30396.84,7839.53,78.3,Semi-Critical,compilation_2024_district.csv,csv
+Madhya Pradesh,2024,Ujjain,98675.18,93741.4,95859.73,59.59,3948.21,99867.52,10011.68,106.54,Over-Exploited,compilation_2024_district.csv,csv
+Madhya Pradesh,2024,Umaria,37390.22,35520.71,4622.64,528.72,1601.49,6752.84,28654.4,19.01,Safe,compilation_2024_district.csv,csv
+Madhya Pradesh,2024,Vidisha,95502.43,90268.86,53171.52,16.21,4032.57,57220.31,32820.59,63.39,Safe,compilation_2024_district.csv,csv
+Maharashtra,2024,Ahmednagar,161064.64,152887.61,114588.35,0.0,6196.74,120785.1,43145.89,79.0,Semi-Critical,compilation_2024_district.csv,csv
+Maharashtra,2024,Akola,39637.81,36856.63,21544.03,0.59,2254.58,23799.2,13106.69,64.57,Safe,compilation_2024_district.csv,csv
+Maharashtra,2024,Amravati,83792.94,77822.22,57474.79,0.0,4209.66,61684.53,22251.16,79.26,Semi-Critical,compilation_2024_district.csv,csv
+Maharashtra,2024,Aurangabad,118554.32,112554.91,69352.38,0.0,3462.54,72814.94,39739.98,64.69,Safe,compilation_2024_district.csv,csv
+Maharashtra,2024,Beed,130289.92,123458.19,68446.53,39.65,4897.27,73383.42,50074.77,59.44,Safe,compilation_2024_district.csv,csv
+Maharashtra,2024,Bhandara,94333.44,87273.37,22414.31,171.66,3701.8,26287.78,60927.98,30.12,Safe,compilation_2024_district.csv,csv
+Maharashtra,2024,Buldhana,91671.0,86320.68,60827.15,0.0,3254.4,64081.64,25190.66,74.24,Semi-Critical,compilation_2024_district.csv,csv
+Maharashtra,2024,Chandrapur,117366.17,111137.71,14945.32,23.96,17833.18,32802.59,78335.09,29.52,Safe,compilation_2024_district.csv,csv
+Maharashtra,2024,Dhule,73230.46,69225.0,33861.76,102.74,1756.46,35720.96,33504.03,51.6,Safe,compilation_2024_district.csv,csv
+Maharashtra,2024,Gadchiroli,107416.49,101426.6,21811.75,1.55,4782.9,26596.33,74830.27,26.22,Safe,compilation_2024_district.csv,csv
+Maharashtra,2024,Gondia,66422.96,62050.44,10181.03,318.71,6029.98,16529.7,45520.74,26.64,Safe,compilation_2024_district.csv,csv
+Maharashtra,2024,Hingoli,102943.05,97779.37,36287.09,2.53,2159.14,38448.77,59424.35,39.32,Safe,compilation_2024_district.csv,csv
+Maharashtra,2024,Jalgaon,144817.9,136987.7,101248.72,313.65,4887.81,106450.16,36664.63,77.71,Semi-Critical,compilation_2024_district.csv,csv
+Maharashtra,2024,Jalna,84654.42,80351.24,40457.75,68.84,1426.56,41953.19,35304.75,52.21,Safe,compilation_2024_district.csv,csv
+Maharashtra,2024,Kolhapur,135989.69,127793.68,52178.04,0.0,2140.38,54318.4,73475.26,42.5,Safe,compilation_2024_district.csv,csv
+Maharashtra,2024,Latur,70877.69,66923.59,33580.73,192.54,2199.63,35972.88,31415.48,53.75,Safe,compilation_2024_district.csv,csv
+Maharashtra,2024,Mumbai,1555.42,1477.65,0.0,60.77,619.37,680.14,797.51,46.03,Safe,compilation_2024_district.csv,csv
+Maharashtra,2024,Mumbai Sub,7153.36,6795.68,0.0,82.27,1787.66,1869.91,4925.77,27.52,Safe,compilation_2024_district.csv,csv
+Maharashtra,2024,Nagpur,102866.93,97081.46,35859.92,354.32,10252.49,46466.69,50628.15,47.86,Safe,compilation_2024_district.csv,csv
+Maharashtra,2024,Nanded,125609.03,119319.56,34865.24,1.21,3385.9,38252.33,81090.42,32.06,Safe,compilation_2024_district.csv,csv
+Maharashtra,2024,Nandurbar,51835.45,49060.49,17497.52,0.0,2991.68,20489.2,28571.29,41.76,Safe,compilation_2024_district.csv,csv
+Maharashtra,2024,Nashik,200913.47,189770.54,104646.41,1202.37,3593.64,109442.4,86065.07,57.67,Safe,compilation_2024_district.csv,csv
+Maharashtra,2024,Osmanabad,89185.8,84683.13,48272.7,0.79,2315.87,50589.39,34273.83,59.74,Safe,compilation_2024_district.csv,csv
+Maharashtra,2024,Palghar,22144.65,20754.02,3929.19,43.8,1017.23,4990.2,15763.82,24.04,Safe,compilation_2024_district.csv,csv
+Maharashtra,2024,Parbhani,87269.66,82906.21,36212.33,0.0,1950.18,38162.49,44743.74,46.03,Safe,compilation_2024_district.csv,csv
+Maharashtra,2024,Pune,195049.73,180459.33,108266.45,0.0,8140.88,116407.3,71509.58,64.51,Safe,compilation_2024_district.csv,csv
+Maharashtra,2024,Raigad,38092.02,36137.84,4227.85,0.0,1982.81,6210.69,29927.15,17.19,Safe,compilation_2024_district.csv,csv
+Maharashtra,2024,Ratnagiri,41076.92,38789.73,5602.73,0.0,1331.9,6934.64,31855.09,17.88,Safe,compilation_2024_district.csv,csv
+Maharashtra,2024,Sangli,141322.34,131740.92,67073.74,0.0,3375.47,70449.22,61692.0,53.48,Safe,compilation_2024_district.csv,csv
+Maharashtra,2024,Satara,111593.41,104697.58,60650.26,0.0,4854.62,65504.91,39595.85,62.57,Safe,compilation_2024_district.csv,csv
+Maharashtra,2024,Sindhudurg,23342.87,22168.09,7429.09,0.0,2223.48,9652.54,12515.55,43.54,Safe,compilation_2024_district.csv,csv
+Maharashtra,2024,Solapur,146513.01,138855.1,102898.49,2.65,4853.01,107754.2,37691.34,77.6,Semi-Critical,compilation_2024_district.csv,csv
+Maharashtra,2024,Thane,17290.15,16336.96,2397.66,0.0,739.61,3137.24,13199.72,19.2,Safe,compilation_2024_district.csv,csv
+Maharashtra,2024,Wardha,89457.39,84882.65,38993.65,118.8,3455.49,42567.91,42458.33,50.15,Safe,compilation_2024_district.csv,csv
+Maharashtra,2024,Washim,63223.28,59944.03,32110.92,8.51,2108.93,34228.39,25715.64,57.1,Safe,compilation_2024_district.csv,csv
+Maharashtra,2024,Yawatmal,124901.16,118034.46,37340.61,23.21,7636.6,45000.38,73037.36,38.12,Safe,compilation_2024_district.csv,csv
+Manipur,2024,Bishnupur,11913.87,10722.48,327.0,0.0,284.88,611.88,10110.6,5.71,Safe,compilation_2024_district.csv,csv
+Manipur,2024,Churachandpur,8287.09,7458.38,270.0,0.0,191.14,461.14,6997.24,6.18,Safe,compilation_2024_district.csv,csv
+Manipur,2024,Imphal East,14948.34,13453.51,573.0,12.0,500.370885,1085.37089,12368.14,8.07,Safe,compilation_2024_district.csv,csv
+Manipur,2024,Imphal West,8699.38,7829.44,285.0,12.0,568.37,865.37,6964.07,11.05,Safe,compilation_2024_district.csv,csv
+Manipur,2024,Thoubal,7937.47,7143.72,240.0,0.0,463.2,703.2,6440.52,9.84,Safe,compilation_2024_district.csv,csv
+Meghalaya,2024,East Garo Hills,9427.3,8484.58,0.0,0.0,339.07,339.06,8116.2,4.0,Safe,compilation_2024_district.csv,csv
+Meghalaya,2024,East Jaintia Hills,16954.04,15258.63,0.0,0.0,190.46,190.47,15047.17,1.25,Safe,compilation_2024_district.csv,csv
+Meghalaya,2024,East Khasi Hills,22693.99,20424.6,0.0,2.1,649.31,651.38,19727.63,3.19,Safe,compilation_2024_district.csv,csv
+Meghalaya,2024,North Garo Hills,9968.42,8350.81,1.8,0.0,407.57,409.37,7909.69,4.9,Safe,compilation_2024_district.csv,csv
+Meghalaya,2024,Ri Bhoi,6580.14,5922.13,0.0,22.47,314.69,337.16,5550.01,5.69,Safe,compilation_2024_district.csv,csv
+Meghalaya,2024,South Garo Hills,23529.51,21176.55,0.0,0.0,251.54,251.54,20904.5,1.19,Safe,compilation_2024_district.csv,csv
+Meghalaya,2024,South West Garo Hills,8092.3,4442.18,511.92,0.0,252.06,763.99,3671.92,17.2,Safe,compilation_2024_district.csv,csv
+Meghalaya,2024,South West Khasi Hills,14357.85,12922.07,0.0,0.0,135.17,135.17,12774.78,1.05,Safe,compilation_2024_district.csv,csv
+Meghalaya,2024,West Garo Hills,31307.11,17582.3,1933.2,0.6,986.94,2920.73,16886.94,16.61,Safe,compilation_2024_district.csv,csv
+Meghalaya,2024,West Jaintia Hills,11257.47,10131.72,0.0,0.0,593.44,593.45,9464.42,5.86,Safe,compilation_2024_district.csv,csv
+Meghalaya,2024,West Khasi Hills,31705.86,28535.27,0.0,0.0,453.13,453.13,28038.1,1.59,Safe,compilation_2024_district.csv,csv
+Mizoram,2024,Aizawl,1573.19,1415.87,0.0,0.0,196.92,196.94,1205.64,13.91,Safe,compilation_2024_district.csv,csv
+Mizoram,2024,Champhai,1601.31,1441.17,0.0,0.0,43.99,43.99,1395.45,3.05,Safe,compilation_2024_district.csv,csv
+Mizoram,2024,Kolasib,2834.97,2551.48,0.0,0.0,31.03,31.02,2518.13,1.22,Safe,compilation_2024_district.csv,csv
+Mizoram,2024,Lawngtlai,3337.81,3004.02,0.0,0.0,101.86,101.85,2890.67,3.39,Safe,compilation_2024_district.csv,csv
+Mizoram,2024,Lunglei,5167.6,4650.85,0.0,0.0,189.46,189.46,4456.13,4.07,Safe,compilation_2024_district.csv,csv
+Mizoram,2024,Mamit,4990.11,4491.1,0.0,0.0,100.28,100.28,4378.2,2.23,Safe,compilation_2024_district.csv,csv
+Mizoram,2024,Saiha,767.18,690.46,0.0,0.0,39.82,39.81,648.62,5.77,Safe,compilation_2024_district.csv,csv
+Mizoram,2024,Serchhip,872.18,784.96,0.0,0.0,47.51,47.51,735.13,6.05,Safe,compilation_2024_district.csv,csv
+Nagaland,2024,Dimapur,23222.22,21572.31,737.83,2.38,808.36,1548.56,19972.88,7.18,Safe,compilation_2024_district.csv,csv
+Nagaland,2024,Kiphire,512.02,460.82,0.0,0.0,9.66,9.66,450.39,2.1,Safe,compilation_2024_district.csv,csv
+Nagaland,2024,Kohima,4353.65,3918.29,0.0,0.2,212.36,212.56,3693.34,5.42,Safe,compilation_2024_district.csv,csv
+Nagaland,2024,Longleng,1503.24,1352.92,0.0,0.0,8.67,8.66,1337.28,0.64,Safe,compilation_2024_district.csv,csv
+Nagaland,2024,Mokokchung,6291.04,5661.94,82.74,0.0,63.52,146.25,5514.91,2.58,Safe,compilation_2024_district.csv,csv
+Nagaland,2024,Mon,4630.2,4167.18,10.99,0.34,139.77,151.1,4015.82,3.63,Safe,compilation_2024_district.csv,csv
+Nagaland,2024,Peren,6030.31,5427.27,183.0,0.0,78.58,261.57,5164.8,4.82,Safe,compilation_2024_district.csv,csv
+Nagaland,2024,Phek,1861.26,1675.13,0.0,0.0,37.33,37.33,1636.96,2.23,Safe,compilation_2024_district.csv,csv
+Nagaland,2024,Tuensang,2882.24,2594.01,0.0,0.0,43.99,43.99,2549.46,1.7,Safe,compilation_2024_district.csv,csv
+Nagaland,2024,Wokha,8676.15,7808.53,5.21,0.29,168.32,173.82,7633.27,2.23,Safe,compilation_2024_district.csv,csv
+Nagaland,2024,Zunheboto,1755.05,1579.54,0.0,0.36,58.52,58.89,1520.51,3.73,Safe,compilation_2024_district.csv,csv
+Odisha,2024,Angul,58857.02,54706.08,23977.16,1242.02,4543.20738,29762.39,24570.79,54.4,Safe,compilation_2024_district.csv,csv
+Odisha,2024,Balasore,142210.56,130843.74,69682.29,1105.0,6499.47078,77286.75,53322.11,59.07,Safe,compilation_2024_district.csv,csv
+Odisha,2024,Bargarh,65590.77,61261.2,29336.74,422.11,4372.25114,34131.07,27303.34,55.71,Safe,compilation_2024_district.csv,csv
+Odisha,2024,Bhadrak,59349.91,53414.9,29169.91,384.54,2782.10437,32336.56,20976.81,60.54,Safe,compilation_2024_district.csv,csv
+Odisha,2024,Bolangir,61634.26,56852.11,23386.88,329.29,5729.99393,29446.18,26891.4,51.79,Safe,compilation_2024_district.csv,csv
+Odisha,2024,Boudh,25984.85,23850.29,9683.55,66.3,1450.74871,11200.59,12583.52,46.96,Safe,compilation_2024_district.csv,csv
+Odisha,2024,Cuttack,76158.46,69058.44,24317.72,983.45,7161.8886,32463.06,36356.66,47.01,Safe,compilation_2024_district.csv,csv
+Odisha,2024,Deogarh,33284.3,29955.86,16351.55,318.24,978.515068,17648.31,12276.1,58.91,Safe,compilation_2024_district.csv,csv
+Odisha,2024,Dhenkanal,48346.75,44823.82,13188.95,404.43,3799.75932,17393.13,27334.94,38.8,Safe,compilation_2024_district.csv,csv
+Odisha,2024,Gajapati,22228.88,20121.47,5390.64,159.12,1729.23721,7278.99,12800.68,36.18,Safe,compilation_2024_district.csv,csv
+Odisha,2024,Ganjam,104358.78,95375.79,28554.86,1860.82,11356.1976,41771.91,52953.5,43.8,Safe,compilation_2024_district.csv,csv
+Odisha,2024,Jagatsinghpur,49957.48,45234.97,23603.94,627.64,2425.9485,26657.53,18542.11,58.93,Safe,compilation_2024_district.csv,csv
+Odisha,2024,Jajpur,56570.26,52262.6,28409.33,627.64,4878.24006,33915.22,18215.19,64.89,Safe,compilation_2024_district.csv,csv
+Odisha,2024,Jharsuguda,21051.26,19489.18,6450.87,1029.86,2517.74628,9998.47,9291.31,51.3,Safe,compilation_2024_district.csv,csv
+Odisha,2024,Kalahandi,68299.7,62767.32,21944.08,842.01,5094.34196,27880.42,34657.33,44.42,Safe,compilation_2024_district.csv,csv
+Odisha,2024,Kandhamal,36969.93,34150.48,8566.16,205.53,2332.39526,11104.11,22982.27,32.52,Safe,compilation_2024_district.csv,csv
+Odisha,2024,Kendrapara,18061.1,16591.13,9260.72,181.22,1183.50766,10625.45,5935.44,64.04,Safe,compilation_2024_district.csv,csv
+Odisha,2024,Keonjhar,92078.88,83705.71,31716.23,691.73,6331.17156,38739.14,44692.81,46.28,Safe,compilation_2024_district.csv,csv
+Odisha,2024,Khurda,46994.42,42763.27,17464.64,2234.31,7300.6328,26999.57,16373.1,63.14,Safe,compilation_2024_district.csv,csv
+Odisha,2024,Koraput,56062.33,51369.72,8144.13,687.31,4600.13239,13431.59,37711.07,26.15,Safe,compilation_2024_district.csv,csv
+Odisha,2024,Malkangiri,36604.5,33667.6,4681.76,0.0,2132.11447,6813.88,26729.05,20.24,Safe,compilation_2024_district.csv,csv
+Odisha,2024,Mayurbhanj,148833.18,138171.27,54104.06,282.88,8014.0401,62400.98,75487.25,45.16,Safe,compilation_2024_district.csv,csv
+Odisha,2024,Nabarangapur,59816.55,54352.44,17072.45,205.53,3961.52522,21239.51,32932.59,39.08,Safe,compilation_2024_district.csv,csv
+Odisha,2024,Nayagarh,38649.47,35847.6,13530.22,48.62,3455.95067,17034.78,18775.22,47.52,Safe,compilation_2024_district.csv,csv
+Odisha,2024,Nuapada,33764.94,31030.29,17758.62,128.18,1960.07026,19846.86,11112.73,63.96,Safe,compilation_2024_district.csv,csv
+Odisha,2024,Puri,64828.89,59644.31,27187.42,0.0,5109.38388,32296.78,27120.5,54.15,Safe,compilation_2024_district.csv,csv
+Odisha,2024,Rayagada,35771.07,33008.78,7863.41,786.76,3084.21569,11734.37,21159.06,35.55,Safe,compilation_2024_district.csv,csv
+Odisha,2024,Sambalpur,66350.61,60756.4,16635.06,1135.94,3269.58554,21040.59,39628.93,34.63,Safe,compilation_2024_district.csv,csv
+Odisha,2024,Subarnapur,27832.88,25784.01,11370.84,79.56,1933.10479,13383.52,12416.95,51.91,Safe,compilation_2024_district.csv,csv
+Odisha,2024,Sundargarh,89815.92,83272.63,29037.58,2397.85,6321.66241,37757.09,45166.17,45.34,Safe,compilation_2024_district.csv,csv
+Punjab,2024,Amritsar,148554.26,133929.96,230369.88,438.41,6391.82,237200.12,0.0,177.11,Over-Exploited,compilation_2024_district.csv,csv
+Punjab,2024,Barnala,56621.17,50959.06,108961.74,43.94,2515.47,111521.14,0.0,218.84,Over-Exploited,compilation_2024_district.csv,csv
+Punjab,2024,Bathinda,121117.8,109006.01,112186.4,347.69,5858.76,118392.87,18363.87,108.61,Over-Exploited,compilation_2024_district.csv,csv
+Punjab,2024,Faridkot,63607.22,57246.5,67327.03,66.46,2607.06,70000.54,0.0,122.28,Over-Exploited,compilation_2024_district.csv,csv
+Punjab,2024,Fatehgarh Sahib,38762.05,34885.84,67117.81,2588.59,2530.31,72236.72,0.0,207.07,Over-Exploited,compilation_2024_district.csv,csv
+Punjab,2024,Fazilka,87871.76,86444.22,48438.84,256.7,5069.54,53765.1,40552.78,62.2,Safe,compilation_2024_district.csv,csv
+Punjab,2024,Firozpur,156332.78,152981.31,165856.23,134.21,3480.64,169471.08,21373.46,110.78,Over-Exploited,compilation_2024_district.csv,csv
+Punjab,2024,Gurdaspur,168606.86,152576.64,200933.33,110.52,7070.63,208114.46,3991.66,136.4,Over-Exploited,compilation_2024_district.csv,csv
+Punjab,2024,Hoshiarpur,89432.61,81546.61,87984.08,131.51,6677.0,94792.59,9548.71,116.24,Over-Exploited,compilation_2024_district.csv,csv
+Punjab,2024,Jalandhar,81248.19,74700.79,173883.31,2750.65,13512.46,190146.38,0.0,254.54,Over-Exploited,compilation_2024_district.csv,csv
+Punjab,2024,Kapurthala,73139.71,71176.94,146009.44,1822.72,3449.33,151281.48,0.0,212.54,Over-Exploited,compilation_2024_district.csv,csv
+Punjab,2024,Ludhiana,155832.61,141103.68,289979.12,8200.97,15013.58,313193.61,0.0,221.96,Over-Exploited,compilation_2024_district.csv,csv
+Punjab,2024,Malerkotla,21583.95,19425.56,56250.62,541.98,1998.21,58790.8,0.0,302.65,Over-Exploited,compilation_2024_district.csv,csv
+Punjab,2024,Mansa,68607.58,61811.63,60442.22,54.43,3243.21,63739.84,12917.23,103.12,Over-Exploited,compilation_2024_district.csv,csv
+Punjab,2024,Moga,83717.57,76337.2,170265.66,122.01,4157.38,174545.04,0.0,228.65,Over-Exploited,compilation_2024_district.csv,csv
+Punjab,2024,Muktsar,98275.76,88448.19,16255.7,73.16,3808.05,20136.89,68274.77,22.77,Safe,compilation_2024_district.csv,csv
+Punjab,2024,Pathankot,48433.27,43941.03,19649.36,88.87,2845.98,22584.21,21329.52,51.4,Safe,compilation_2024_district.csv,csv
+Punjab,2024,Patiala,92457.49,83373.78,170164.74,677.87,7982.59,178825.22,0.0,214.49,Over-Exploited,compilation_2024_district.csv,csv
+Punjab,2024,Rupnagar,43617.05,39540.14,34450.95,656.95,2882.7,37990.56,6607.14,96.08,Critical,compilation_2024_district.csv,csv
+Punjab,2024,Sas Nagar,24175.01,21789.92,20069.99,3490.03,4160.06,27720.09,1390.47,127.22,Over-Exploited,compilation_2024_district.csv,csv
+Punjab,2024,Sbs Nagar,55106.17,49880.33,57909.85,269.45,2591.68,60770.97,2214.47,121.83,Over-Exploited,compilation_2024_district.csv,csv
+Punjab,2024,Sangrur,70725.06,63684.95,192910.13,1593.71,4980.69,199484.52,0.0,313.24,Over-Exploited,compilation_2024_district.csv,csv
+Punjab,2024,Tarn Taran,71620.92,68586.46,126621.09,102.06,4725.05,131448.19,0.0,191.65,Over-Exploited,compilation_2024_district.csv,csv
+Rajasthan,2024,Ajmer,38032.66,34229.38,45810.92,176.0,1273.44,47260.39,0.0,138.07,Over-Exploited,compilation_2024_district.csv,csv
+Rajasthan,2024,Alwar,77260.14,69534.11,113614.48,3413.35,13731.72,130759.52,0.0,188.05,Over-Exploited,compilation_2024_district.csv,csv
+Rajasthan,2024,Banswara,23172.19,20854.96,11947.13,4.02,2476.76,14427.91,6604.63,69.18,Safe,compilation_2024_district.csv,csv
+Rajasthan,2024,Baran,64735.91,58262.32,69312.6,102.57,8769.96,78185.13,2561.45,134.2,Over-Exploited,compilation_2024_district.csv,csv
+Rajasthan,2024,Barmer,39167.95,35251.14,38697.5,438.0,7406.14,46541.65,1424.12,132.03,Over-Exploited,compilation_2024_district.csv,csv
+Rajasthan,2024,Bharatpur,39975.13,36332.89,38398.53,71.85,6391.83,44862.24,0.0,123.48,Over-Exploited,compilation_2024_district.csv,csv
+Rajasthan,2024,Bhilwara,45446.19,40901.56,58601.47,735.87,4743.18,64080.52,596.01,156.67,Over-Exploited,compilation_2024_district.csv,csv
+Rajasthan,2024,Bikaner,31227.34,28104.6,29018.64,71.0,10017.7,39107.34,4823.64,139.15,Over-Exploited,compilation_2024_district.csv,csv
+Rajasthan,2024,Bundi,34657.61,31919.76,28168.48,66.0,3920.14,32154.62,5377.31,100.74,Over-Exploited,compilation_2024_district.csv,csv
+Rajasthan,2024,Chittaurgarh,34745.33,31270.77,48268.8,107.23,2163.43,50539.49,115.86,161.62,Over-Exploited,compilation_2024_district.csv,csv
+Rajasthan,2024,Churu,16487.25,15250.88,15893.78,4.76,3758.54,19657.07,1798.97,128.89,Over-Exploited,compilation_2024_district.csv,csv
+Rajasthan,2024,Dausa,26928.57,24235.72,47454.87,3.19,11605.09,59063.15,0.0,243.7,Over-Exploited,compilation_2024_district.csv,csv
+Rajasthan,2024,Dhaulpur,28108.41,25297.55,30318.12,15.73,5019.14,35353.0,1215.67,139.75,Over-Exploited,compilation_2024_district.csv,csv
+Rajasthan,2024,Dungarpur,22459.06,20232.32,11596.9,1.11,905.72,12503.76,7728.57,61.8,Safe,compilation_2024_district.csv,csv
+Rajasthan,2024,Ganganagar,48152.93,43337.64,17262.04,39.0,43.72,17344.72,25992.92,40.02,Safe,compilation_2024_district.csv,csv
+Rajasthan,2024,Hanumangarh,22826.5,20543.84,11457.62,200.0,1502.2,13159.83,7384.01,64.06,Safe,compilation_2024_district.csv,csv
+Rajasthan,2024,Jaipur,74637.71,67484.18,107436.27,1662.63,41267.1,150366.0,0.0,222.82,Over-Exploited,compilation_2024_district.csv,csv
+Rajasthan,2024,Jaisalmer,10601.92,9541.72,29979.0,5.84,4143.25,34128.09,0.0,357.67,Over-Exploited,compilation_2024_district.csv,csv
+Rajasthan,2024,Jalor,48510.36,44942.21,75636.66,2.58,4441.84,80081.08,471.5,178.19,Over-Exploited,compilation_2024_district.csv,csv
+Rajasthan,2024,Jhalawar,55518.88,50157.01,53592.26,0.41,4089.75,57682.42,5321.23,115.0,Over-Exploited,compilation_2024_district.csv,csv
+Rajasthan,2024,Jhunjhunu,24652.04,22357.78,35312.16,564.16,13220.18,49096.49,0.0,219.59,Over-Exploited,compilation_2024_district.csv,csv
+Rajasthan,2024,Jodhpur,41361.71,37528.63,80484.01,677.58,15815.84,96977.44,267.33,258.41,Over-Exploited,compilation_2024_district.csv,csv
+Rajasthan,2024,Karauli,34104.68,30828.0,44226.66,0.07,4835.65,49062.38,1806.94,159.15,Over-Exploited,compilation_2024_district.csv,csv
+Rajasthan,2024,Kota,51867.87,46681.09,42148.85,180.93,9095.99,51425.78,4581.4,110.16,Over-Exploited,compilation_2024_district.csv,csv
+Rajasthan,2024,Nagaur,64054.04,58044.65,91082.88,1147.65,14476.77,106707.29,536.02,183.84,Over-Exploited,compilation_2024_district.csv,csv
+Rajasthan,2024,Pali,34058.94,30827.92,44057.09,17.58,4637.22,48711.88,1986.71,158.01,Over-Exploited,compilation_2024_district.csv,csv
+Rajasthan,2024,Pratapgarh,22991.89,20692.7,26342.58,19.0,623.96,26985.55,954.65,130.41,Over-Exploited,compilation_2024_district.csv,csv
+Rajasthan,2024,Rajsamand,11825.7,10643.12,10413.18,391.64,2514.1,13318.93,588.43,125.14,Over-Exploited,compilation_2024_district.csv,csv
+Rajasthan,2024,Sawai Madhopur,44524.69,40775.93,57387.39,0.22,7563.4,64951.03,0.0,159.29,Over-Exploited,compilation_2024_district.csv,csv
+Rajasthan,2024,Sikar,37425.71,33895.28,51781.85,221.34,13792.76,65795.96,879.35,194.12,Over-Exploited,compilation_2024_district.csv,csv
+Rajasthan,2024,Sirohi,31140.37,28026.32,30659.8,340.77,1930.88,32931.45,763.1,117.5,Over-Exploited,compilation_2024_district.csv,csv
+Rajasthan,2024,Tonk,44284.31,40086.8,30213.07,36.0,10911.56,41160.6,3024.13,102.68,Over-Exploited,compilation_2024_district.csv,csv
+Rajasthan,2024,Udaipur,32618.98,29388.32,24313.61,2059.79,3797.15,30170.56,1529.56,102.66,Over-Exploited,compilation_2024_district.csv,csv
+Sikkim,2024,Gangtok,6816.66,6134.97,285.1,6.08,116.98,408.17,5722.41,6.65,Safe,compilation_2024_district.csv,csv
+Sikkim,2024,Gyalshing,3791.57,3412.42,206.1,0.0,31.2,237.31,3174.38,6.95,Safe,compilation_2024_district.csv,csv
+Sikkim,2024,Mangan,3716.59,3344.94,83.6,0.0,21.26,104.86,3239.77,3.13,Safe,compilation_2024_district.csv,csv
+Sikkim,2024,Namchi,3545.96,3191.38,136.45,16.19,60.6,213.28,2976.51,6.68,Safe,compilation_2024_district.csv,csv
+Sikkim,2024,Pakyong,5022.81,4520.53,120.6,61.2,37.85,219.65,4299.45,4.86,Safe,compilation_2024_district.csv,csv
+Sikkim,2024,Soreng,1270.97,1143.87,62.7,0.0,27.09,89.8,1053.44,7.85,Safe,compilation_2024_district.csv,csv
+Tamil Nadu,2024,Ariyalur,37721.25,34339.78,16653.4,53.34,1219.86,17926.61,16475.09,52.2,Safe,compilation_2024_district.csv,csv
+Tamil Nadu,2024,Chengalpattu,62787.98,56583.85,37533.4,322.95,781.81,38638.2,17348.75,68.28,Safe,compilation_2024_district.csv,csv
+Tamil Nadu,2024,Chennai,10217.89,9296.52,175.9,1137.2,10296.87,11609.99,835.15,124.89,Over-Exploited,compilation_2024_district.csv,csv
+Tamil Nadu,2024,Coimbatore,60383.89,54421.92,45128.29,404.57,1647.61,47180.46,22168.41,86.69,Semi-Critical,compilation_2024_district.csv,csv
+Tamil Nadu,2024,Cuddalore,111824.88,100940.65,63909.12,80.29,1594.02,65583.44,41022.47,64.97,Safe,compilation_2024_district.csv,csv
+Tamil Nadu,2024,Dharmapuri,47810.97,43029.84,40307.49,30.8,736.59,41074.89,5615.47,95.46,Critical,compilation_2024_district.csv,csv
+Tamil Nadu,2024,Dindigul,62166.17,56087.7,60130.57,349.6,1694.77,62174.95,10109.55,110.85,Over-Exploited,compilation_2024_district.csv,csv
+Tamil Nadu,2024,Erode,73605.86,66369.68,52781.09,411.91,931.96,54124.99,12329.27,81.55,Semi-Critical,compilation_2024_district.csv,csv
+Tamil Nadu,2024,Kallakurichchi,67131.54,61034.42,50210.55,20.4,676.85,50907.82,12474.78,83.41,Semi-Critical,compilation_2024_district.csv,csv
+Tamil Nadu,2024,Kancheepuram,57920.51,52255.09,24849.3,668.03,318.5,25835.83,25936.36,49.44,Safe,compilation_2024_district.csv,csv
+Tamil Nadu,2024,Kanniyakumari,32933.53,29640.18,3801.0,106.75,1032.85,4940.63,24681.68,16.67,Safe,compilation_2024_district.csv,csv
+Tamil Nadu,2024,Karur,34015.99,30795.17,29038.26,329.76,463.61,29831.63,7663.58,96.87,Critical,compilation_2024_district.csv,csv
+Tamil Nadu,2024,Krishnagiri,48402.82,43886.28,40979.08,574.55,527.39,42081.02,5690.73,95.89,Critical,compilation_2024_district.csv,csv
+Tamil Nadu,2024,Madurai,78705.7,73366.74,40779.15,3634.35,4706.21,49119.7,25741.91,66.95,Safe,compilation_2024_district.csv,csv
+Tamil Nadu,2024,Mayiladuthurai,39485.34,35536.8,42550.88,0.0,1355.66,43906.57,2666.16,123.55,Over-Exploited,compilation_2024_district.csv,csv
+Tamil Nadu,2024,Nagapattinam,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,compilation_2024_district.csv,csv
+Tamil Nadu,2024,Namakkal,59780.72,54217.01,55115.15,84.8,5718.74,60918.67,9966.44,112.36,Over-Exploited,compilation_2024_district.csv,csv
+Tamil Nadu,2024,Perambalur,25321.14,22900.04,24539.24,32.9,490.73,25062.87,7573.77,109.44,Over-Exploited,compilation_2024_district.csv,csv
+Tamil Nadu,2024,Pudukkottai,96945.89,87294.89,42923.38,546.0,895.98,44365.37,42144.78,50.82,Safe,compilation_2024_district.csv,csv
+Tamil Nadu,2024,Ramanathapuram,48633.81,43770.38,3781.2,62.3,679.01,4522.44,38489.85,10.33,Safe,compilation_2024_district.csv,csv
+Tamil Nadu,2024,Ranipet,28341.01,25829.98,21072.85,1084.27,770.71,22927.83,3394.42,88.76,Semi-Critical,compilation_2024_district.csv,csv
+Tamil Nadu,2024,Salem,52995.79,47696.16,68596.25,337.5,1056.53,69990.28,9705.83,146.74,Over-Exploited,compilation_2024_district.csv,csv
+Tamil Nadu,2024,Sivagangai,66038.65,59693.81,15893.92,225.5,1463.1,17582.53,41324.77,29.45,Safe,compilation_2024_district.csv,csv
+Tamil Nadu,2024,Tenkasi,58059.41,52384.29,39052.1,179.54,932.74,40164.38,21602.95,76.67,Semi-Critical,compilation_2024_district.csv,csv
+Tamil Nadu,2024,Thanjavur,104762.25,94354.19,74142.8,684.2,20290.11,95117.13,11705.6,100.81,Over-Exploited,compilation_2024_district.csv,csv
+Tamil Nadu,2024,The Nilgiris,14741.3,13267.16,650.7,52.4,199.27,902.35,10372.71,6.8,Safe,compilation_2024_district.csv,csv
+Tamil Nadu,2024,Theni,31406.73,28266.03,20927.78,92.11,616.23,21636.12,8504.09,76.54,Semi-Critical,compilation_2024_district.csv,csv
+Tamil Nadu,2024,Thiruvarur,23692.54,21323.29,12958.49,19.95,1359.9,14338.38,9087.18,67.24,Safe,compilation_2024_district.csv,csv
+Tamil Nadu,2024,Thoothukudi,68729.18,62013.4,20861.18,305.05,448.01,21614.22,39666.84,34.85,Safe,compilation_2024_district.csv,csv
+Tamil Nadu,2024,Tiruchirappalli,80486.24,72493.05,51991.65,260.3,739.35,52991.3,29826.46,73.1,Semi-Critical,compilation_2024_district.csv,csv
+Tamil Nadu,2024,Tirunelveli,83678.9,75788.59,31938.9,87.24,722.37,32748.55,42779.56,43.21,Safe,compilation_2024_district.csv,csv
+Tamil Nadu,2024,Tirupathur,10037.15,9033.43,11974.79,71.69,529.48,12575.96,116.06,139.22,Over-Exploited,compilation_2024_district.csv,csv
+Tamil Nadu,2024,Tiruppur,62009.74,55944.24,45914.55,296.05,572.52,46783.04,11072.52,83.62,Semi-Critical,compilation_2024_district.csv,csv
+Tamil Nadu,2024,Tiruvallur,86267.47,78655.65,39680.3,1158.26,2095.22,42933.82,33663.11,54.58,Safe,compilation_2024_district.csv,csv
+Tamil Nadu,2024,Tiruvannamalai,121599.71,110146.16,82925.18,228.6,8121.39,91275.12,23841.22,82.87,Semi-Critical,compilation_2024_district.csv,csv
+Tamil Nadu,2024,Vellore,16999.72,15335.17,16290.75,335.28,2003.69,18629.72,647.47,121.48,Over-Exploited,compilation_2024_district.csv,csv
+Tamil Nadu,2024,Villupuram,103094.63,93425.09,79391.09,19.63,2174.35,81585.1,15622.9,87.33,Semi-Critical,compilation_2024_district.csv,csv
+Tamil Nadu,2024,Virudhunagar,82588.45,74736.43,41148.01,65.36,487.38,41700.76,34213.98,55.8,Safe,compilation_2024_district.csv,csv
+Telangana,2024,Adilabad,61056.68,55241.46,16618.86,264.77,2846.88,19730.57,35525.33,35.72,Safe,compilation_2024_district.csv,csv
+Telangana,2024,Bhadradri Kothagudem,109164.91,98716.33,23618.26,3558.42,4110.11,31286.78,70127.04,31.69,Safe,compilation_2024_district.csv,csv
+Telangana,2024,Hanumakonda,52862.31,47653.91,26156.21,920.64,1703.61,28780.47,20194.46,60.39,Safe,compilation_2024_district.csv,csv
+Telangana,2024,Hyderabad,6414.0,5804.94,0.0,415.8,5551.07,5966.86,862.49,102.79,Over-Exploited,compilation_2024_district.csv,csv
+Telangana,2024,Jagtial,56992.52,51304.51,19737.75,595.7,303.46,20637.1,29450.48,40.22,Safe,compilation_2024_district.csv,csv
+Telangana,2024,Jangaon,38258.9,34559.23,18052.53,525.96,1394.98,19973.76,14625.65,57.8,Safe,compilation_2024_district.csv,csv
+Telangana,2024,Jayashankar Bhupalapally,44245.01,40000.39,15547.55,1018.61,632.23,17198.46,23497.06,43.0,Safe,compilation_2024_district.csv,csv
+Telangana,2024,Jogulamba Gadwal,39695.98,35761.4,11900.04,132.26,358.04,12390.25,23068.73,34.65,Safe,compilation_2024_district.csv,csv
+Telangana,2024,Kamareddy,68324.33,61869.98,30614.58,702.6,1025.51,32342.83,28826.2,52.28,Safe,compilation_2024_district.csv,csv
+Telangana,2024,Karimnagar,98770.15,89026.87,23049.45,861.88,779.26,24690.39,64493.26,27.73,Safe,compilation_2024_district.csv,csv
+Telangana,2024,Khammam,103571.11,93586.78,37203.39,1311.31,4019.24,42533.94,51934.36,45.45,Safe,compilation_2024_district.csv,csv
+Telangana,2024,Komarambheem Asifabad,66118.51,59754.67,8651.79,425.53,433.66,9510.71,49699.58,15.92,Safe,compilation_2024_district.csv,csv
+Telangana,2024,Mahabubabad,62398.41,56158.48,27560.6,1585.56,1287.76,30433.93,25830.58,54.19,Safe,compilation_2024_district.csv,csv
+Telangana,2024,Mahabubnagar,34774.47,31527.85,21417.84,718.26,112.61,22248.79,9334.74,70.57,Semi-Critical,compilation_2024_district.csv,csv
+Telangana,2024,Mancherial,96026.39,86868.4,21951.03,2059.83,478.68,24489.77,58358.12,28.19,Safe,compilation_2024_district.csv,csv
+Telangana,2024,Medak,48389.34,43947.31,26187.05,1031.81,673.54,27892.03,17194.71,63.47,Safe,compilation_2024_district.csv,csv
+Telangana,2024,Medchal Malkajgiri,10483.89,9464.96,4249.52,1413.1,1123.65,6786.33,3732.2,71.7,Semi-Critical,compilation_2024_district.csv,csv
+Telangana,2024,Mulug,59466.15,53916.59,11973.17,98.71,545.57,12617.57,38988.64,23.4,Safe,compilation_2024_district.csv,csv
+Telangana,2024,Nagarkurnool,80897.69,72905.06,30033.15,398.35,1391.36,31822.88,41623.91,43.65,Safe,compilation_2024_district.csv,csv
+Telangana,2024,Nalgonda,121181.33,109340.28,47735.31,4319.48,5188.29,57243.08,54607.45,52.35,Safe,compilation_2024_district.csv,csv
+Telangana,2024,Narayanpet,28814.21,25989.08,10686.1,404.89,186.98,11277.72,14311.06,43.39,Safe,compilation_2024_district.csv,csv
+Telangana,2024,Nirmal,70612.62,63935.64,21430.4,771.72,1080.36,23282.66,40673.5,36.42,Safe,compilation_2024_district.csv,csv
+Telangana,2024,Nizamabad,104014.55,94427.25,50151.83,372.68,2189.97,52714.5,36110.44,55.83,Safe,compilation_2024_district.csv,csv
+Telangana,2024,Peddapalle,49494.45,44754.64,17608.48,1512.0,1190.47,20310.98,24901.06,45.38,Safe,compilation_2024_district.csv,csv
+Telangana,2024,Rajanna Siricilla,50675.93,45807.07,27196.98,1094.44,117.81,28409.15,17284.32,62.02,Safe,compilation_2024_district.csv,csv
+Telangana,2024,Rangareddy,57721.68,52159.42,29779.83,1139.22,3755.25,34673.61,18777.42,66.48,Safe,compilation_2024_district.csv,csv
+Telangana,2024,Sangareddy,41385.53,37516.73,15595.7,1653.28,2158.95,19407.9,18672.49,51.73,Safe,compilation_2024_district.csv,csv
+Telangana,2024,Siddipet,66493.87,60617.33,39533.39,952.5,330.52,40816.57,20197.15,67.33,Safe,compilation_2024_district.csv,csv
+Telangana,2024,Suryapet,62661.39,56731.91,18069.6,1266.8,1559.64,20896.07,35574.08,36.83,Safe,compilation_2024_district.csv,csv
+Telangana,2024,Vikarabad,52979.57,47682.74,19359.94,68.4,517.16,19945.65,27683.84,41.83,Safe,compilation_2024_district.csv,csv
+Telangana,2024,Wanaparthy,64211.52,57811.82,22922.72,261.55,261.46,23445.71,26978.6,40.56,Safe,compilation_2024_district.csv,csv
+Telangana,2024,Warangal,50748.67,45910.53,23072.07,1256.37,906.45,25234.71,20980.03,54.96,Safe,compilation_2024_district.csv,csv
+Telangana,2024,Yadadri Bhuvanagiri,81377.86,73533.09,40923.75,4268.02,2466.29,47658.08,30396.39,64.81,Safe,compilation_2024_district.csv,csv
+Tripura,2024,Dhalai,22711.97,18006.45,135.3,0.15,956.15,1091.58,16858.81,6.06,Safe,compilation_2024_district.csv,csv
+Tripura,2024,Gomati,23871.72,19603.61,164.19,0.17,904.37,1068.73,18503.88,5.45,Safe,compilation_2024_district.csv,csv
+Tripura,2024,Khowai,12237.71,10887.32,327.71,24.0,660.64,1012.37,9856.1,9.3,Safe,compilation_2024_district.csv,csv
+Tripura,2024,North Tripura,13721.76,9924.68,32.4,11.27,1005.7,1049.36,8831.88,10.57,Safe,compilation_2024_district.csv,csv
+Tripura,2024,Sepahijala,18891.43,15086.56,761.2,3.49,1026.74,1791.41,13265.83,11.87,Safe,compilation_2024_district.csv,csv
+Tripura,2024,South Tripura,25732.66,20501.29,295.3,5.54,956.11,1256.96,19211.58,6.13,Safe,compilation_2024_district.csv,csv
+Tripura,2024,Unakoti,10448.18,8989.75,16.05,4.83,670.56,691.44,8269.35,7.69,Safe,compilation_2024_district.csv,csv
+Tripura,2024,West Tripura,17675.86,15014.27,773.19,211.93,2238.95,3224.07,11713.47,21.47,Safe,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Agra,89131.38,80518.66,83152.89,223.67,11068.3,94444.82,4498.09,117.3,Over-Exploited,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Aligarh,99228.18,91286.9,60271.96,872.35,11863.38,73007.68,20664.04,79.98,Semi-Critical,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Ambedkar Nagar,80543.11,72488.78,39080.47,78.58,6394.32,45553.36,26658.91,62.84,Safe,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Amethi,89771.29,81110.01,47641.45,608.09,5013.26,53262.78,27616.77,65.67,Safe,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Amroha,55527.99,50307.38,40929.33,2416.38,4894.99,48240.68,4489.42,95.89,Critical,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Auraiya,68126.53,61313.87,35224.42,10.61,2946.38,38181.42,23037.15,62.27,Safe,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Ayodhya,95269.54,85742.61,45480.06,676.05,7259.86,53415.97,31763.99,62.3,Safe,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Azamgarh,140317.67,127154.42,61649.02,25.57,13833.73,75508.28,50643.05,59.38,Safe,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Bagpat,36373.02,32735.71,28712.05,155.41,2540.21,31407.67,3679.54,95.94,Critical,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Bahraich,148939.14,139593.44,72340.06,396.12,9863.25,82599.43,56386.44,59.17,Safe,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Ballia,95436.89,85893.17,45364.22,9.02,8267.97,53641.2,31747.65,62.45,Safe,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Balrampur,98039.58,91195.86,45424.02,551.65,6278.67,52254.34,38470.17,57.3,Safe,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Banda,73301.12,66450.21,39960.02,0.0,4029.32,43989.34,22233.22,66.2,Safe,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Barabanki,210506.64,190799.27,108984.7,360.09,9120.54,118465.32,71783.98,62.09,Safe,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Bareilly,125028.96,114240.31,67089.85,2136.24,13539.46,82765.54,32942.42,72.45,Semi-Critical,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Basti,83453.81,75397.22,42529.44,227.99,6574.79,49332.24,25737.62,65.43,Safe,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Bijnor,148761.9,135119.09,85592.11,1494.62,8006.9,95093.68,39686.79,70.38,Semi-Critical,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Budaun,82431.18,76150.59,55202.88,64.0,7923.83,63190.67,14088.89,82.98,Semi-Critical,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Bulandshahar,158045.53,145393.42,130687.12,1201.9,6212.44,138101.49,13923.39,94.98,Critical,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Chandauli,56804.22,51421.87,24751.2,130.86,4696.3,29578.38,21643.5,57.52,Safe,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Chitrakoot,43872.74,40047.16,30537.93,0.04,2631.54,33169.49,6675.13,82.83,Semi-Critical,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Deoria,147163.11,134166.95,77061.54,44.28,6612.4,83718.23,50214.95,62.4,Safe,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Etah,86569.68,78438.94,52220.56,74.47,4666.91,56961.95,21303.79,72.62,Semi-Critical,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Etawah,71257.35,64705.87,30479.6,161.17,3282.95,33923.72,30634.07,52.43,Safe,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Farrukhabad,47064.6,43601.75,28319.03,12.64,4037.27,32368.91,11025.64,74.24,Semi-Critical,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Fatehpur,116584.93,106602.72,72559.2,16.53,7470.48,80046.23,28472.71,75.09,Semi-Critical,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Firozabad,80556.45,72500.8,69968.3,28.55,6817.9,76814.75,8186.52,105.95,Over-Exploited,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,G.B.Nagar,49626.65,44663.98,46259.2,0.0,1558.51,47817.71,1813.76,107.06,Over-Exploited,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Ghaziabad,42822.13,38539.92,37218.5,3388.98,7198.33,47805.78,2062.38,124.04,Over-Exploited,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Ghazipur,105416.87,95654.61,49221.36,68.53,7013.64,56303.52,39002.17,58.86,Safe,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Gonda,122252.69,112972.64,58613.45,686.05,9939.23,69238.73,43028.81,61.29,Safe,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Gorakhpur,173978.61,159038.02,90729.76,1156.06,9538.75,101424.58,57154.05,63.77,Safe,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Hamirpur,45654.6,41346.26,25197.53,426.45,2213.38,27837.36,13454.14,67.33,Safe,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Hapur,50281.79,46636.03,43090.45,1550.98,3.44,44644.87,1991.04,95.73,Critical,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Hardoi,177857.81,161785.59,88700.3,1513.95,8745.49,98959.74,62388.15,61.17,Safe,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Hathras,72701.83,65431.64,57072.9,194.67,4206.09,61473.69,8677.25,93.95,Critical,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Jalaun,103736.71,93767.55,47860.78,31.58,4367.29,52259.64,41365.94,55.73,Safe,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Jaunpur,131093.51,119174.87,69600.95,228.63,13796.44,83626.02,34772.64,70.17,Semi-Critical,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Jhansi,74157.88,67359.0,40748.34,81.29,3242.62,44072.24,23090.04,65.43,Safe,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Kannauj,59543.3,54250.97,38278.34,19.01,4464.92,42762.27,16936.74,78.82,Semi-Critical,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Kanpur Dehat,81343.31,73560.35,47473.73,965.12,4090.97,52529.82,20918.56,71.41,Semi-Critical,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Kanpur Nagar,87856.47,80026.17,54595.04,616.52,8071.9,63283.47,16603.66,79.08,Semi-Critical,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Kasganj,73299.8,66587.28,42566.47,13.52,4071.27,46651.27,19682.2,70.06,Semi-Critical,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Kaushambi,51407.65,46266.88,32447.0,0.7,4631.75,37079.46,10236.21,80.14,Semi-Critical,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Kushi Nagar,173784.99,157015.89,72569.98,191.65,8828.7,81590.32,74799.6,51.96,Safe,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Lakhimpur Kheri,227979.86,210316.03,116147.28,1849.69,12418.52,130415.51,78628.95,62.01,Safe,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Lalitpur,39658.76,36339.3,27055.28,1.67,3522.5,30579.47,5506.42,84.15,Semi-Critical,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Lucknow,83039.01,76635.04,30888.79,7318.57,12737.57,50944.91,25816.23,66.48,Safe,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Mahoba,30635.76,27843.33,24406.7,0.41,1171.79,25578.91,3218.42,91.87,Critical,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Mahrajganj,112828.38,103591.24,59101.2,24.03,7231.06,66356.32,36767.4,64.06,Safe,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Mainpuri,95311.9,86235.19,58325.69,9.59,5040.03,63375.29,24311.54,73.49,Semi-Critical,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Mathura,138900.9,127931.21,84118.91,1574.82,6606.14,92299.91,36892.7,72.15,Semi-Critical,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Maunath Bhanjan,51145.46,46650.57,23739.05,9.37,6509.68,30258.11,15868.32,64.86,Safe,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Meerut,84453.58,77691.2,47248.74,2890.76,9622.18,59761.67,19784.03,76.92,Semi-Critical,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Mirzapur,62568.82,57060.42,28200.88,142.77,6922.27,35265.93,21396.9,61.8,Safe,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Moradabad,70856.02,64413.95,43241.03,1154.69,10265.87,54661.6,12714.54,84.86,Semi-Critical,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Muzaffarnagar,111445.57,102812.54,70259.38,2562.99,6771.55,79593.85,24128.38,77.42,Semi-Critical,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Pilibhit,119729.6,107756.63,61628.89,525.01,5496.49,67650.39,39833.78,62.78,Safe,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Pratapgarh,141696.61,129527.85,91157.06,35.9,8330.1,99523.08,29635.22,76.84,Semi-Critical,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Prayagraj,143024.6,128986.46,75874.78,1711.19,16204.08,93790.05,36429.92,72.71,Semi-Critical,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Raibareli,124226.75,114976.47,58540.32,75.72,7227.3,65843.32,48687.03,57.27,Safe,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Rampur,81314.89,74288.38,47015.01,851.96,5280.57,53147.53,20842.38,71.54,Semi-Critical,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Saharanpur,150153.97,137219.87,123853.49,1519.06,7382.82,132755.4,21476.32,96.75,Critical,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Sambhal,47708.17,43439.14,30964.46,1378.2,5842.79,38185.44,4940.88,87.91,Semi-Critical,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Sant Kabir Nagar,53971.7,48574.52,24634.21,250.18,4393.35,29277.72,19058.47,60.27,Safe,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Sant Ravidas Nagar,87848.74,79063.87,58966.02,408.68,3522.48,62897.17,16040.32,79.55,Semi-Critical,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Shahjahanpur,134522.6,123787.72,69247.97,2061.13,8534.96,79844.05,43326.53,64.5,Safe,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Shamli,46970.57,43708.51,40937.06,296.76,3041.93,44275.77,1741.08,101.3,Over-Exploited,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Shrawasti,57550.25,52479.2,26706.13,0.0,3309.95,30016.08,22140.62,57.2,Safe,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Siddharth Nagar,96469.22,88147.16,49166.81,4.5,7512.4,56683.74,30896.46,64.31,Safe,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Sitapur,207187.48,188033.77,95746.3,626.08,11470.16,107842.54,79405.53,57.35,Safe,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Sonbhadra,57363.6,51768.25,21249.33,685.01,4400.06,26334.41,25103.03,50.87,Safe,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Sultanpur,94429.06,84986.17,46135.58,5.81,6270.96,52412.36,32276.87,61.67,Safe,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Unnao,174631.19,158167.11,87098.17,1331.94,8781.44,97211.53,60364.37,61.46,Safe,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Varanasi,51219.99,46631.29,30240.23,241.69,10689.83,41171.74,8726.59,88.29,Semi-Critical,compilation_2024_district.csv,csv
+Uttarakhand,2024,Dehradun,56714.24,51042.82,11711.99,712.07,7978.24,20402.3,30115.99,39.97,Safe,compilation_2024_district.csv,csv
+Uttarakhand,2024,Haridwar,47490.74,43557.6,22359.84,3592.13,2536.9,28488.87,10902.16,65.41,Safe,compilation_2024_district.csv,csv
+Uttarakhand,2024,Nainital,30035.93,27032.34,8060.14,2041.08,3963.11,14064.33,12849.9,52.03,Safe,compilation_2024_district.csv,csv
+Uttarakhand,2024,Udhamsingh Nagar,79611.33,74774.5,32366.87,6612.59,3212.67,42192.13,28764.0,56.43,Safe,compilation_2024_district.csv,csv
+West Bengal,2024,Alipurduar,129084.49,116176.02,9366.1,163.89,3418.7,12948.7,102957.05,11.15,Safe,compilation_2024_district.csv,csv
+West Bengal,2024,Bankura,159264.84,146192.08,50234.5,390.9,8709.99,59335.32,88231.78,40.59,Safe,compilation_2024_district.csv,csv
+West Bengal,2024,Birbhum,114059.84,104947.15,24501.5,1317.3,8536.52,34355.33,70160.38,32.74,Safe,compilation_2024_district.csv,csv
+West Bengal,2024,Dakshin Dinajpur,114098.83,102933.14,58067.8,174.69,3964.68,62207.17,40615.53,60.43,Safe,compilation_2024_district.csv,csv
+West Bengal,2024,Darjiling,43104.74,38794.25,2132.7,834.51,3398.72,6365.91,32095.45,16.41,Safe,compilation_2024_district.csv,csv
+West Bengal,2024,Haora,22626.23,20923.07,1248.0,345.19,2677.2,4270.39,16228.43,20.41,Safe,compilation_2024_district.csv,csv
+West Bengal,2024,Hugli,130600.61,118374.08,50788.6,2135.42,10594.08,63518.09,54901.24,53.66,Safe,compilation_2024_district.csv,csv
+West Bengal,2024,Jalpaiguri,188358.73,169522.85,12700.5,1498.05,6392.21,20590.78,146556.74,12.15,Safe,compilation_2024_district.csv,csv
+West Bengal,2024,Jhargram,101570.25,93568.7,20429.6,63.09,2821.17,23313.88,70166.08,24.92,Safe,compilation_2024_district.csv,csv
+West Bengal,2024,Kalimpong,4002.31,3602.07,0.0,2.46,62.42,64.87,3536.8,1.8,Safe,compilation_2024_district.csv,csv
+West Bengal,2024,Koch Bihar,207326.29,186593.66,79018.8,101.07,6963.92,86083.77,100188.08,46.13,Safe,compilation_2024_district.csv,csv
+West Bengal,2024,Kolkatta,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Safe,compilation_2024_district.csv,csv
+West Bengal,2024,Malda,117832.3,107153.03,27805.5,307.23,10303.26,38415.99,67789.17,35.85,Safe,compilation_2024_district.csv,csv
+West Bengal,2024,Murshidabad,196754.57,180910.35,90904.8,384.66,18235.52,109525.0,69208.13,60.54,Safe,compilation_2024_district.csv,csv
+West Bengal,2024,Nadia,189998.34,172778.47,135236.0,477.11,11466.5,147179.61,24862.4,85.18,Semi-Critical,compilation_2024_district.csv,csv
+West Bengal,2024,North 24 Parganas,153179.5,142302.6,84074.2,2139.42,12994.5,99208.11,41892.41,69.72,Safe,compilation_2024_district.csv,csv
+West Bengal,2024,Paschim Barddhaman,24882.83,22608.64,2602.84,3683.06,4946.0,11231.89,11184.67,49.68,Safe,compilation_2024_district.csv,csv
+West Bengal,2024,Paschim Medinipur,241323.49,218845.39,103186.4,1248.81,11852.73,116287.92,102252.84,53.14,Safe,compilation_2024_district.csv,csv
+West Bengal,2024,Purba Barddhaman,204733.48,186513.55,83940.2,1082.89,11368.64,96391.73,91176.43,51.68,Safe,compilation_2024_district.csv,csv
+West Bengal,2024,Purba Medinipur,67116.56,60404.89,17103.2,18.05,4848.4,21969.68,38035.75,36.37,Safe,compilation_2024_district.csv,csv
+West Bengal,2024,Puruliya,58576.58,52857.96,2001.2,137.37,7229.19,9367.75,43083.86,17.72,Safe,compilation_2024_district.csv,csv
+West Bengal,2024,South 24 Parganas,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Safe,compilation_2024_district.csv,csv
+West Bengal,2024,Uttar Dinajpur,120484.47,110198.41,43425.1,843.03,8133.44,52401.58,57188.12,47.55,Safe,compilation_2024_district.csv,csv
+Andaman & Nicobar Islands,2024,N & M Andaman,15807.22,14226.49,0.8,13.12,258.49,272.39,13943.4,1.91,Safe,compilation_2024_district.csv,csv
+Andaman & Nicobar Islands,2024,Nicobar,11012.38,9911.13,0.25,0.92,87.08,88.24,9819.3,0.89,Safe,compilation_2024_district.csv,csv
+Andaman & Nicobar Islands,2024,South Andaman,10797.72,9717.96,10.65,13.62,318.45,342.69,9362.1,3.53,Safe,compilation_2024_district.csv,csv
+Chandigarh,2024,Chandigarh,5513.9,4962.51,550.5,217.66,2513.54,3281.7,1680.81,66.13,Safe,compilation_2024_district.csv,csv
+Dadra And Nagar Haveli And Daman And Diu,2024,Dadra Nagar Haveli,8815.86,8233.1,888.62,8565.98,1292.4,10747.0,794.29,130.53,Over-Exploited,compilation_2024_district.csv,csv
+Dadra And Nagar Haveli And Daman And Diu,2024,Daman,2937.41,2790.53,215.1,4215.38,0.0,4430.48,0.0,158.77,Over-Exploited,compilation_2024_district.csv,csv
+Dadra And Nagar Haveli And Daman And Diu,2024,Diu,582.64,553.51,42.2,1239.89,0.0,1282.09,0.0,231.63,Over-Exploited,compilation_2024_district.csv,csv
+Delhi,2024,Central,2463.12,2216.808,248.57,0.0,1547.32,1795.89,450.71,81.01242868,Semi-Critical,compilation_2024_district.csv,csv
+Delhi,2024,East,1659.8,1493.82,118.99,0.2,1348.84,1468.03,36.86,98.27355371,Critical,compilation_2024_district.csv,csv
+Delhi,2024,Nazul Land,554.24,498.816,232.8,0.0,86.27,319.07,179.75,63.96547023,Safe,compilation_2024_district.csv,csv
+Delhi,2024,New Delhi,3022.42,2720.178,686.86,2.2,2984.67,3673.73,0.0,135.0547648,Over-Exploited,compilation_2024_district.csv,csv
+Delhi,2024,North,4451.68,4006.512,491.81,50.31,4044.73,4586.85,29.6,114.4848686,Over-Exploited,compilation_2024_district.csv,csv
+Delhi,2024,North East,1775.65,1598.085,154.72,0.0,1573.25,1727.97,102.19,108.1275401,Over-Exploited,compilation_2024_district.csv,csv
+Delhi,2024,North West,3814.43,3432.987,511.32,0.56,1857.97,2369.85,1063.13,69.03172077,Safe,compilation_2024_district.csv,csv
+Delhi,2024,Shahdara,1614.31,1452.879,338.42,0.5,1358.59,1697.51,3.86,116.837672,Over-Exploited,compilation_2024_district.csv,csv
+Delhi,2024,South,4512.5,4061.25,709.9,0.0,3857.71,4567.61,6.34,112.4680825,Over-Exploited,compilation_2024_district.csv,csv
+Delhi,2024,South East,2691.15,2422.035,220.17,12.74,2144.45,2377.36,44.66,98.1554767,Critical,compilation_2024_district.csv,csv
+Delhi,2024,South West,7443.7,6699.33,3981.46,0.0,2357.88,6339.34,328.56,94.62647757,Critical,compilation_2024_district.csv,csv
+Delhi,2024,West,3986.42,3587.778,731.98,0.6,2797.79,3530.37,169.3,98.399901,Critical,compilation_2024_district.csv,csv
+Jammu & Kashmir,2024,Anantnag,13945.18,12550.67,369.25,37.8,1959.88,2366.96,10183.71,18.86,Safe,compilation_2024_district.csv,csv
+Jammu & Kashmir,2024,Bandipora,6488.21,5839.38,11.2,1.08,660.86,673.14,5166.25,11.53,Safe,compilation_2024_district.csv,csv
+Jammu & Kashmir,2024,Baramulla,17157.65,15441.85,364.12,5.4,1846.32,2215.84,13226.02,14.35,Safe,compilation_2024_district.csv,csv
+Jammu & Kashmir,2024,Barmulla,,0.0,0.0,0.0,0.0,,0.0,,,compilation_2024_district.csv,csv
+Jammu & Kashmir,2024,Budgam,5276.77,4765.08,106.43,5.4,1212.71,1324.54,3440.54,27.8,Safe,compilation_2024_district.csv,csv
+Jammu & Kashmir,2024,Doda,1038.91,935.02,16.81,5.4,170.32,192.52,742.51,20.59,Safe,compilation_2024_district.csv,csv
+Jammu & Kashmir,2024,Ganderbal,939.75,845.77,190.46,10.43,245.27,446.15,399.62,52.75,Safe,compilation_2024_district.csv,csv
+Jammu & Kashmir,2024,Jammu,46735.56,42061.98,5187.27,719.39,7732.75,13639.44,28422.55,32.43,Safe,compilation_2024_district.csv,csv
+Jammu & Kashmir,2024,Kathua,24611.41,22406.66,2991.36,641.2,3713.08,7345.65,15061.02,32.78,Safe,compilation_2024_district.csv,csv
+Jammu & Kashmir,2024,Kishtwar,1317.44,1185.69,31.5,4.32,150.5,186.34,999.35,15.72,Safe,compilation_2024_district.csv,csv
+Jammu & Kashmir,2024,Kulgam,6811.81,6130.63,157.8,29.16,1067.78,1254.75,4875.88,20.47,Safe,compilation_2024_district.csv,csv
+Jammu & Kashmir,2024,Kupwara,,0.0,0.0,0.0,0.0,,0.0,,,compilation_2024_district.csv,csv
+Jammu & Kashmir,2024,Kupwarar,6248.84,5623.96,16.81,10.8,1171.84,1199.43,4424.53,21.33,Safe,compilation_2024_district.csv,csv
+Jammu & Kashmir,2024,Mirpur,,0.0,0.0,0.0,0.0,,0.0,,,compilation_2024_district.csv,csv
+Jammu & Kashmir,2024,Muzaffarabad,,0.0,0.0,0.0,0.0,,0.0,,,compilation_2024_district.csv,csv
+Jammu & Kashmir,2024,Poonch,5155.22,4639.69,332.5,5.4,444.5,782.4,3857.29,16.86,Safe,compilation_2024_district.csv,csv
+Jammu & Kashmir,2024,Pulwama,6728.1,6055.28,481.75,15.12,1492.05,1988.9,4066.39,32.85,Safe,compilation_2024_district.csv,csv
+Jammu & Kashmir,2024,Rajouri,28735.46,26025.27,787.5,5.4,1228.5,2021.42,24003.85,7.77,Safe,compilation_2024_district.csv,csv
+Jammu & Kashmir,2024,Ramban,707.52,636.77,59.5,5.4,147.0,211.91,424.86,33.28,Safe,compilation_2024_district.csv,csv
+Jammu & Kashmir,2024,Reasi,24295.84,21866.26,364.12,36.49,2003.02,2403.63,19462.63,10.99,Safe,compilation_2024_district.csv,csv
+Jammu & Kashmir,2024,Samba,21921.84,19784.75,431.34,156.39,2139.28,2727.03,17057.75,13.78,Safe,compilation_2024_district.csv,csv
+Jammu & Kashmir,2024,Shopian,7384.67,6646.22,129.6,27.0,869.76,1026.36,5619.86,15.44,Safe,compilation_2024_district.csv,csv
+Jammu & Kashmir,2024,Srinagar,12207.45,10986.71,44.81,328.42,6574.7,6947.93,4038.78,63.24,Safe,compilation_2024_district.csv,csv
+Jammu & Kashmir,2024,Srinagar Hilly Area,,0.0,0.0,0.0,0.0,,0.0,,,compilation_2024_district.csv,csv
+Jammu & Kashmir,2024,Udhampur,17484.9,15902.05,464.95,119.9,1771.38,2356.22,13545.84,14.82,Safe,compilation_2024_district.csv,csv
+Ladakh,2024,Kargil,1560.85,1404.78,7.24,17.9,454.57,479.72,925.06,34.15,Safe,compilation_2024_district.csv,csv
+Ladakh,2024,Leh,5181.04,4662.92,65.67,49.85,1281.61,1397.16,3265.76,29.96,Safe,compilation_2024_district.csv,csv
+Lakshadweep,2024,Amini,301.0,128.0,0.0,0.0,70.0,70.0,55.0,55.0,Safe,compilation_2024_district.csv,csv
+Lakshadweep,2024,Androth,375.0,162.0,0.0,0.0,86.0,86.0,74.0,53.0,Safe,compilation_2024_district.csv,csv
+Lakshadweep,2024,Kavaratti,334.0,136.0,0.0,0.0,101.0,101.0,33.0,74.0,Semi-Critical,compilation_2024_district.csv,csv
+Lakshadweep,2024,Kiltan,141.0,58.0,0.0,0.0,36.0,36.0,21.0,62.0,Safe,compilation_2024_district.csv,csv
+Lakshadweep,2024,Minicoy,230.14,86.68,0.0,0.0,56.92,56.92,28.2,65.67,Safe,compilation_2024_district.csv,csv
+Puducherry,2024,Puducherry,14717.17,13497.8,6888.5,547.2,4253.43,11689.14,1671.71,86.6,Semi-Critical,compilation_2024_district.csv,csv
+Puducherry,2024,Karaikal,4277.9,3850.1,528.78,17.58,933.74,1480.1,2330.37,38.44,Safe,compilation_2024_district.csv,csv

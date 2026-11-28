@@ -1,0 +1,15 @@
+state,assessment_year,district,annual_recharge_ham,extractable_resource_ham,extraction_irrigation_ham,extraction_industrial_ham,extraction_domestic_ham,total_extraction_ham,future_availability_ham,stage_of_extraction_pct,category,source_file,source_sheet
+Maharashtra,2024,Mumbai,1555.42,1477.65,0.0,60.77,619.37,680.14,797.51,46.03,Safe,compilation_2024_district.csv,csv
+Maharashtra,2024,Mumbai Sub,7153.36,6795.68,0.0,82.27,1787.66,1869.91,4925.77,27.52,Safe,compilation_2024_district.csv,csv
+Maharashtra,2024,Raigad,38092.02,36137.84,4227.85,0.0,1982.81,6210.69,29927.15,17.19,Safe,compilation_2024_district.csv,csv
+Maharashtra,2024,Thane,17290.15,16336.96,2397.66,0.0,739.61,3137.24,13199.72,19.2,Safe,compilation_2024_district.csv,csv
+Tamil Nadu,2024,Chengalpattu,62787.98,56583.85,37533.4,322.95,781.81,38638.2,17348.75,68.28,Safe,compilation_2024_district.csv,csv
+Tamil Nadu,2024,Chennai,10217.89,9296.52,175.9,1137.2,10296.87,11609.99,835.15,124.89,Over-Exploited,compilation_2024_district.csv,csv
+Tamil Nadu,2024,Kancheepuram,57920.51,52255.09,24849.3,668.03,318.5,25835.83,25936.36,49.44,Safe,compilation_2024_district.csv,csv
+Tamil Nadu,2024,Tiruvallur,86267.47,78655.65,39680.3,1158.26,2095.22,42933.82,33663.11,54.58,Safe,compilation_2024_district.csv,csv
+Telangana,2024,Hyderabad,6414.0,5804.94,0.0,415.8,5551.07,5966.86,862.49,102.79,Over-Exploited,compilation_2024_district.csv,csv
+Telangana,2024,Medchal Malkajgiri,10483.89,9464.96,4249.52,1413.1,1123.65,6786.33,3732.2,71.7,Semi-Critical,compilation_2024_district.csv,csv
+Telangana,2024,Rangareddy,57721.68,52159.42,29779.83,1139.22,3755.25,34673.61,18777.42,66.48,Safe,compilation_2024_district.csv,csv
+Telangana,2024,Sangareddy,41385.53,37516.73,15595.7,1653.28,2158.95,19407.9,18672.49,51.73,Safe,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,G.B.Nagar,49626.65,44663.98,46259.2,0.0,1558.51,47817.71,1813.76,107.06,Over-Exploited,compilation_2024_district.csv,csv
+Uttar Pradesh,2024,Ghaziabad,42822.13,38539.92,37218.5,3388.98,7198.33,47805.78,2062.38,124.04,Over-Exploited,compilation_2024_district.csv,csv
