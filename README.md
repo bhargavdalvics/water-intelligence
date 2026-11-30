@@ -4,6 +4,38 @@
 
 ![Water risk index by district](outputs/figures/district_risk_index.png)
 
+## The app: Water Risk Checker
+
+The project includes a web app that turns the analysis into a decision tool. Anyone can describe a planned data centre and see its water footprint and risk before it is built.
+
+| Page | What it does |
+|---|---|
+| **Check a new data centre** | Choose a district, IT capacity (MW), load, cooling type, water source and cycles of concentration. Get annual and monthly water use, litres per kWh, people-equivalent, PUE, CO2, the district's groundwater status, a 0-100 water risk score with its breakdown, a side-by-side comparison of cooling types, and recommendations. |
+| **Find the best location** | Runs the same data centre through all 30 districts and ranks them from lowest to highest risk. |
+| **Risk map** | All 161 existing data centres on a map, coloured by risk and sized by capacity, with filters. |
+| **Ranking table** | Searchable, filterable ranking by data centre and by district, with CSV download. |
+| **How it works** | The method, assumptions and data sources in plain language. |
+
+![Check a new data centre](docs/screenshots/check_site.png)
+
+### Run it on your computer
+
+You need Python 3.10 or newer.
+
+```bash
+# 1. get the code
+git clone https://github.com/bhargavdalvics/water-intelligence.git
+cd water-intelligence
+
+# 2. install the libraries (once)
+python3 -m pip install -r requirements.txt
+
+# 3. start the app
+python3 -m streamlit run Home.py
+```
+
+The app opens in your browser at http://localhost:8501. If the terminal asks for an email the first time, just press Enter. Press `Ctrl + C` in the terminal to stop it.
+
 ## Key findings
 
 1. **Data centres cluster in places that are already short of groundwater.** 32% of the data centres (52 of 161) sit in a district CGWB rates *Over-Exploited*, meaning more groundwater is pumped each year than is recharged. Nationally, only 14% of districts carry that rating.
@@ -66,7 +98,11 @@ data/
     dc_locations.csv                      the 30 districts and the coordinates used for the weather
     weather_daily.csv, weather_annual_summary.csv, groundwater_target_districts.csv
 scripts/             data download and cleaning (NASA POWER, CGWB)
+Home.py              the web app's start page (streamlit run Home.py)
+pages/               the app's other pages
+app_common.py        shared code for the app pages
 src/
+  water_engine.py      assesses a proposed data centre, compares cooling types and locations, writes recommendations
   cooling_model.py     psychrometric cooling-tower water model
   build_ranking.py     joins the data, scores and ranks
   sensitivity.py       weight and assumption sensitivity
