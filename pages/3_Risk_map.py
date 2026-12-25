@@ -3,10 +3,10 @@ import streamlit as st
 
 from app_common import TIER_COLOURS, TIER_ORDER, load
 
-st.set_page_config(page_title="Risk map", page_icon="🗺️", layout="wide")
+st.set_page_config(page_title="Risk map", layout="wide")
 ranking, _, _ = load()
 
-st.title("🗺️ Risk map of existing data centres")
+st.title("Risk map of existing data centres")
 st.write("Each dot is a data centre. Colour shows water risk, size shows capacity. Hover over a dot for details.")
 
 with st.sidebar:

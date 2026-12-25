@@ -8,11 +8,11 @@ import streamlit as st
 
 from app_common import TIER_COLOURS, TIER_ORDER, load
 
-st.set_page_config(page_title="Water Risk Checker", page_icon="💧", layout="wide")
+st.set_page_config(page_title="Water Risk Checker", layout="wide")
 
 ranking, district, _ = load()
 
-st.title("💧 Water Risk Checker for Indian Data Centres")
+st.title("Water Risk Checker for Indian Data Centres")
 st.markdown(
     "Data centres cool their servers with water. In India most use **evaporative cooling towers**, "
     "which evaporate about **2 litres of water for every kWh** the servers use. Many of them are being "

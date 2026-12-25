@@ -3,10 +3,10 @@ import streamlit as st
 
 from app_common import TIER_COLOURS, TIER_ORDER, engine, load, site_inputs
 
-st.set_page_config(page_title="Find the best location", page_icon="📍", layout="wide")
+st.set_page_config(page_title="Find the best location", layout="wide")
 load()
 
-st.title("📍 Find the best location")
+st.title("Find the best location")
 st.write("Same data centre, every district. The app checks all 30 locations and puts the lowest risk first.")
 
 with st.sidebar:
