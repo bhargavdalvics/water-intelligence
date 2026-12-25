@@ -2,10 +2,10 @@ import streamlit as st
 
 from app_common import TIER_ORDER, load
 
-st.set_page_config(page_title="Ranking table", page_icon="📊", layout="wide")
+st.set_page_config(page_title="Ranking table", layout="wide")
 ranking, district, _ = load()
 
-st.title("📊 Ranking table")
+st.title("Ranking table")
 
 tab1, tab2 = st.tabs(["By data centre", "By district"])
 

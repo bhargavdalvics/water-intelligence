@@ -4,10 +4,10 @@ import streamlit as st
 
 from app_common import TIER_COLOURS, engine, fmt_litres, load, site_inputs
 
-st.set_page_config(page_title="Check a new data centre", page_icon="🏭", layout="wide")
+st.set_page_config(page_title="Check a new data centre", layout="wide")
 load()
 
-st.title("🏭 Check a new data centre")
+st.title("Check a new data centre")
 st.write("Describe the data centre you want to build. The results update as you change anything.")
 
 with st.sidebar:

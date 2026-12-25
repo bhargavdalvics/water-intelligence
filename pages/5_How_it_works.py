@@ -2,9 +2,9 @@ import streamlit as st
 
 from app_common import engine
 
-st.set_page_config(page_title="How it works", page_icon="ℹ️", layout="wide")
+st.set_page_config(page_title="How it works", layout="wide")
 
-st.title("ℹ️ How it works")
+st.title("How it works")
 
 st.markdown("""
 ### The problem
